@@ -19,14 +19,15 @@
       ><a href="mailto:a0merr05@louisville.edu">a0merr05@louisville.edu</a><span class="sep">&bull;</span
       ><a href="https://a0merr.github.io/">a0merr.github.io</a><span class="sep">&bull;</span
       ><a href="https://github.com/a0merr">github.com/a0merr</a><span class="sep">&bull;</span
-      ><a href="https://www.linkedin.com/in/andrew-merritt-ab425537a">LinkedIn</a>
+      ><a href="https://www.linkedin.com/in/andrew-merritt-ab425537a">linkedin.com/in/andrew-merritt-ab425537a</a>
     </p>
 
     <p class="summary">
       Cybersecurity-focused Computer Science student (3.62 GPA, graduating December 2027) who builds
       detection tooling, autonomous AI agents, and quantitative infrastructure in Python, Java, and
       C++ &mdash; shipped end to end: a Sigma detection-as-code CLI that validates 99.2% of
-      SigmaHQ&rsquo;s rules, a self-directed ML research agent, and a 126&times;-faster backtester.
+      SigmaHQ&rsquo;s rules, a live operations dashboard for AI agents, a self-directed ML research
+      agent, and a 126&times; faster backtester.
     </p>
 
     <p class="availability">
@@ -38,10 +39,10 @@
     <div class="entry">
       <div class="row">
         <span class="title">University of Louisville &mdash; J.B. Speed School of Engineering</span>
-        <span class="meta">Expected December 2027</span>
+        <span class="meta">Expected Dec 2027</span>
       </div>
       <div class="subtitle">
-        B.A. in Computer Science &bull; GPA 3.62 / 4.0 &bull; Louisville, KY
+        B.A. in Computer Science &bull; GPA 3.62/4.0 &bull; Louisville, KY
       </div>
       <ul>
         <li>
@@ -56,9 +57,9 @@
     <h2>Technical Skills</h2>
     <div class="entry skills">
       <div><span class="label">Languages</span> Python, C++, C, Java, C#, TypeScript, JavaScript, SQL (expanding: Rust)</div>
-      <div><span class="label">AI / ML</span> PyTorch, NumPy, Pandas, Anthropic API, LLM agent orchestration and tool-use design</div>
-      <div><span class="label">Systems</span> Spring Boot, PostgreSQL, React, Node.js, REST API design, Docker, GitHub Actions CI/CD, Testcontainers, Linux</div>
-      <div><span class="label">Security</span> Sigma detection rules, SARIF, detection as code, JWT and bcrypt, secret scanning (gitleaks), dependency pinning</div>
+      <div><span class="label">AI / ML</span> PyTorch, NumPy, Pandas, Anthropic API, Claude Code, LLM agent orchestration and tool-use design, OpenTelemetry</div>
+      <div><span class="label">Systems</span> Spring Boot, PostgreSQL, React, Node.js, Cloudflare Workers, REST API design, Docker, GitHub Actions CI/CD, Testcontainers, Linux</div>
+      <div><span class="label">Security</span> Sigma detection rules, SARIF, detection as code, Cloudflare Access, JWT and bcrypt, secret scanning (gitleaks), dependency pinning</div>
     </div>
 
     <h2>Projects</h2>
@@ -70,8 +71,8 @@
       </div>
       <ul>
         <li>
-          Built a CLI that scans syslog and JSON logs against Sigma rules and emits SARIF 2.1.0, so
-          findings land in GitHub&rsquo;s Security tab; --fail-on high gates a CI pipeline.
+          Built a CLI that scans syslog and JSON logs against Sigma rules and emits SARIF 2.1.0 for
+          GitHub&rsquo;s Security tab; --fail-on high gates CI.
         </li>
         <li>
           Wrote a recursive-descent parser for Sigma&rsquo;s condition grammar (and/or/not,
@@ -87,29 +88,23 @@
 
     <div class="entry">
       <div class="row">
-        <span class="title">axiom-backtest &mdash; Event-Driven Backtesting Framework</span>
-        <span class="meta">Python &bull; github.com/a0merr/axiom-backtest</span>
+        <span class="title">Agent HQ &mdash; Live Operations Dashboard for AI Agents</span>
+        <span class="meta">JavaScript &bull; Cloudflare Workers &bull; github.com/a0merr/agent-hq-public</span>
       </div>
       <ul>
         <li>
-          Built an event-driven backtester modeling frictions most backtests omit &mdash; per-share
-          commission with order minimums, daily short-borrow accrual, margin interest &mdash; plus
-          ruin detection and gross leverage caps.
+          Built a live 3D office showing what each AI agent and scheduled bot is doing (Claude Code,
+          Codex, Gemini CLI, Python): each checks in through hooks or a Python helper to a Cloudflare
+          Worker and D1 (SQLite) database; phone alerts flag approvals and failures.
         </li>
         <li>
-          Implemented four slippage models ranked by realism (fixed, volatility-aware, square-root
-          volume impact, order-book depth-aware), where execution cost at 50% of bar volume spans 5bp
-          to 3,846bp under liquidity stress.
+          Treated it as a security boundary: Cloudflare Access plus a password login, a strict Content
+          Security Policy, constant-time token checks, secrets redacted from streamed terminal output,
+          and a remote PowerShell relay that agent tokens can never open.
         </li>
         <li>
-          Replaced per-bar pandas lookups with vectorized alignment: 864,332 rows/sec against 6,877, a
-          126&times; speedup processing a 10M-row dataset in ~8.5s at ~1.1GB.
-        </li>
-        <li>
-          Case study under rolling-origin walk-forward validation (50/200 MA crossover,
-          SPY/QQQ/EFA/TLT/GLD, 2010&ndash;2024): Sharpe 0.78, 95% CI [0.30, 1.27], OOS mean 0.81
-          across 10 folds &mdash; and reported that it underperforms buy-and-hold SPY at 0.84. Built
-          to falsify strategies, not flatter them.
+          Ingests OpenTelemetry metrics to track Claude Code tokens and cost per agent; four Node test
+          suites run the API on in-memory SQLite.
         </li>
       </ul>
     </div>
@@ -123,17 +118,35 @@
         <li>
           Built an autonomous research agent that trains a small GPT, reads each run&rsquo;s loss and
           validation metrics, rewrites its own hyperparameters across a seven-dimension search space,
-          and re-runs &mdash; 20 experiments per unattended overnight cycle.
+          and re-runs: 20 experiments per unattended overnight cycle.
         </li>
         <li>
           Designed the agent&rsquo;s tool interface and state handling so a malformed or out-of-range
-          run result cannot corrupt the next training configuration &mdash; guardrails on an agent
-          holding write access to its own experiment config.
+          run result cannot corrupt the next training configuration: guardrails on an agent holding
+          write access to its own experiment config.
         </li>
         <li>
-          Streamed live loss curves, experiment history, and the agent&rsquo;s stated reasoning for
-          every change to a browser dashboard, making each decision auditable. Companion build
-          (autolab) runs end to end with no API key or GPU, so reviewers can reproduce it locally.
+          Streamed loss curves, experiment history and the agent&rsquo;s stated reasoning for every
+          change to a browser dashboard, so each decision is auditable.
+        </li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="title">axiom-backtest &mdash; Event-Driven Backtesting Framework</span>
+        <span class="meta">Python &bull; github.com/a0merr/axiom-backtest</span>
+      </div>
+      <ul>
+        <li>
+          Replaced per-bar pandas lookups with vectorized alignment: 864,332 rows/sec against 6,877, a
+          126&times; speedup on a 10M-row dataset (~8.5s).
+        </li>
+        <li>
+          Case study under rolling-origin walk-forward validation (50/200 MA crossover,
+          2010&ndash;2024): Sharpe 0.78, 95% CI [0.30, 1.27], OOS mean 0.81 across 10 folds &mdash; and
+          reported that it underperforms buy-and-hold SPY at 0.84. Built to falsify strategies, not
+          flatter them.
         </li>
       </ul>
     </div>
@@ -145,18 +158,16 @@
       </div>
       <ul>
         <li>
-          Ingests trading-bot fills into PostgreSQL through a Spring Boot REST API, with JWT
-          authentication and Testcontainers-backed integration tests running against a real database
-          rather than mocks.
+          Spring Boot REST API that ingests trading-bot fills into PostgreSQL, with JWT auth and
+          Testcontainers tests against a real database, not mocks.
         </li>
       </ul>
     </div>
 
     <div class="additional">
-      <span class="label">Additional</span> Terminal Arcade &mdash; Snake and Tetris on a custom ANSI
-      engine (Python, standard library only) &bull; python-baseline &mdash; production-ready template
-      (tests, CI, Docker, pre-commit) &bull; ASList&lt;T&gt; generic sorted container (C++ templates)
-      &bull; IDD Programming Challenge 2026 (TypeScript, CI)
+      <span class="label">Additional:</span> Terminal Arcade (ANSI engine, Python) &bull;
+      python-baseline (CI, Docker) &bull; ASList&lt;T&gt; (C++ templates) &bull; IDD Challenge 2026
+      (TypeScript)
     </div>
 
     <h2>Open Source</h2>
@@ -232,7 +243,7 @@
       <ul>
         <li>
           First Year Leadership Program (top 10%) &bull; Dean&rsquo;s List: Fall 2024, Fall 2025,
-          Spring 2026 &bull; Anthropic (17 certifications) and Google Cloud (3 badges), Jun 2026
+          Spring 2026 &bull; Anthropic: 17 certifications &bull; Google Cloud: 3 skill badges
         </li>
       </ul>
     </div>
