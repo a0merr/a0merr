@@ -24,7 +24,7 @@ J.B. Speed School of Engineering
 
 CS student at the University of Louisville (**3.62 GPA**, graduating **December 2027**), shipping clean, secure software across security tooling, AI agents, and quantitative systems.
 
-📍 Louisville, KY &nbsp;·&nbsp; 🔐 Cybersecurity &nbsp;·&nbsp; 🔭 Building AI agents & security tooling &nbsp;·&nbsp; 💼 Seeking a **Summer 2027** SWE internship &nbsp;·&nbsp; 🎯 Available full-time from **January 2028** — [reach out](mailto:a0merr05@louisville.edu)
+📍 Louisville, KY area &nbsp;·&nbsp; 🔐 Cybersecurity &nbsp;·&nbsp; 🔭 Building AI agents & security tooling &nbsp;·&nbsp; 💼 Seeking a **Summer 2027** SWE internship &nbsp;·&nbsp; 🎯 Available full-time from **January 2028** — [reach out](mailto:a0merr05@louisville.edu)
 
 ---
 
@@ -53,17 +53,28 @@ CS student at the University of Louisville (**3.62 GPA**, graduating **December 
 
 ### 🔐 Security & Open Source
 
-**[SigmaHQ/sigma](https://github.com/SigmaHQ/sigma)** — [PR #6080](https://github.com/SigmaHQ/sigma/pull/6080) *· open, maintainer-approved ✅*<br>
-Contributed to **Sigma**, the open standard for SIEM detection rules used across blue teams and threat-detection pipelines. Pinned CI test/validation deps into dedicated requirements files and added `pip` caching across the GitHub Actions workflows — an unrelated upstream release can't break contributor PRs, and CI stops re-downloading each run. Validated locally (Python 3.14): tests pass, `sigma check` clean, no detection rules touched.
+**[SigmaHQ/sigma](https://github.com/SigmaHQ/sigma)** — [PR #6080](https://github.com/SigmaHQ/sigma/pull/6080) *· open, one approval so far, needs a second*<br>
+Contributed to **Sigma**, the open standard for SIEM detection rules used across blue teams and threat-detection pipelines. Pinned CI test/validation deps into dedicated requirements files and added `pip` caching to the test workflow — an unrelated upstream release can't break contributor PRs, and CI stops re-downloading each run. Validated locally (Python 3.14): tests pass, `sigma check` clean, no detection rules touched.
 
 **[siglint](https://github.com/a0merr/siglint)** &nbsp;·&nbsp; `Python` `Detection Engineering` `SARIF`<br>
 Detection-as-code CLI that scans logs against **Sigma rules** and pushes findings into GitHub's **Security tab** via SARIF. Implements Sigma's condition grammar (`and/or/not`, `1 of selection_*`) and modifiers (`windash`, `cidr`, `re`…) — **99.2% of SigmaHQ's 3,161 rules load and validate**. Thresholds catch brute force per source IP; `--fail-on high` gates CI.
+
+**[secstatus](https://github.com/a0merr/secstatus)** &nbsp;·&nbsp; `Python` `eBPF` `Linux`<br>
+Host intrusion detection for a Linux desktop: an **eBPF** probe sees every outbound TCP connect with the command that made it, and anything outside the learned baseline raises an alert. Treats its own input as hostile: process names are sanitized, because one could otherwise [run a command through the status panel](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile).
 
 ---
 
 ### 📂 Featured Projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🏢 [Agent HQ](https://github.com/a0merr/agent-hq-public) &nbsp;·&nbsp; `JavaScript` `Cloudflare Workers` `three.js` &nbsp;·&nbsp; [**Live demo ↗**](https://agent-hq-demo.a0merr.workers.dev)
+A 3D office that shows what my AI agents and scheduled bots are doing: who's working, who's stuck, and who needs approval. A director agent writes briefs and hands out work, but **its tools can't ship code, spend money or send messages**. Runs on a Worker and D1 behind Cloudflare Access, with phone alerts for failures and missed runs.
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
@@ -102,7 +113,9 @@ Snake and Tetris on a custom ANSI engine with threaded input — Tetris has a 7-
 </tr>
 </table>
 
-**More:** [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [Finance Dashboard](https://github.com/a0merr/finance-dashboard) · [Country Data Sorter](https://github.com/a0merr/country-data-sorter) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026) · [Password Generator](https://github.com/a0merr/password-generator)
+**Team project:** [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-) — a four-person class project where I was project manager and built the staff side: pickups, low-stock alerts and reports. Express, SQLite, and unit, browser and accessibility tests.
+
+**More:** [Ohio River Way map](https://github.com/a0merr/ohio-river-way-map) · [python-baseline](https://github.com/a0merr/python-baseline) · [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)
 
 ---
 
