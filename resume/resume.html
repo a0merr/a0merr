@@ -59,7 +59,7 @@
       <div><span class="label">Languages</span> Python, C++, C, Java, C#, TypeScript, JavaScript, SQL (expanding: Rust)</div>
       <div><span class="label">AI / ML</span> PyTorch, NumPy, Pandas, Anthropic API, Claude Code, LLM agent orchestration and tool-use design, OpenTelemetry</div>
       <div><span class="label">Systems</span> Spring Boot, PostgreSQL, React, Node.js, Cloudflare Workers, REST API design, Docker, GitHub Actions CI/CD, Testcontainers, Linux</div>
-      <div><span class="label">Security</span> Sigma detection rules, SARIF, detection as code, Cloudflare Access, JWT and bcrypt, secret scanning (gitleaks), dependency pinning</div>
+      <div><span class="label">Security</span> Sigma detection rules, SARIF, detection as code, eBPF, Cloudflare Access, JWT and bcrypt, secret scanning (gitleaks), dependency pinning</div>
     </div>
 
     <h2>Projects</h2>
@@ -82,6 +82,23 @@
         <li>
           Added per-source-IP sliding-window thresholds that catch brute force, e.g. 5 failed SSH
           logins in a minute.
+        </li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="title">secstatus / netwatch &mdash; Host Intrusion Detection for Linux and Windows</span>
+        <span class="meta">Python &bull; eBPF &bull; Rust &bull; github.com/a0merr/secstatus</span>
+      </div>
+      <ul>
+        <li>
+          Built a Linux daemon whose eBPF probe sees every outbound TCP connect with the command that
+          made it, learns a baseline, and alerts on anything new; process names are treated as hostile input.
+        </li>
+        <li>
+          Wrote a Rust monitor for Windows and Linux that flags new programs by code signer or file path,
+          so a fake chrome.exe or /tmp/curl stands out.
         </li>
       </ul>
     </div>
@@ -125,10 +142,6 @@
           run result cannot corrupt the next training configuration: guardrails on an agent holding
           write access to its own experiment config.
         </li>
-        <li>
-          Streamed loss curves, experiment history and the agent&rsquo;s stated reasoning for every
-          change to a browser dashboard, so each decision is auditable.
-        </li>
       </ul>
     </div>
 
@@ -165,7 +178,8 @@
     </div>
 
     <div class="additional">
-      <span class="label">Additional:</span> Terminal Arcade (ANSI engine, Python) &bull;
+      <span class="label">Additional:</span> Campus Food Pantry (project manager, team of 4; Express, SQLite) &bull;
+      Terminal Arcade (ANSI engine, Python) &bull;
       python-baseline (CI, Docker) &bull; ASList&lt;T&gt; (C++ templates) &bull; IDD Challenge 2026
       (TypeScript)
     </div>
@@ -181,11 +195,6 @@
           Hardened the CI supply chain of the open detection-rule standard (3,000+ rules used across
           SIEM platforms) by pinning test and validation dependencies into dedicated requirements
           files, so an upstream release can no longer break contributor pull requests.
-        </li>
-        <li>
-          Added pip caching to the test workflow, eliminating redundant package
-          downloads per run. Validated on Python 3.14: full suite passing, sigma check clean, zero
-          detection rules modified.
         </li>
       </ul>
     </div>
