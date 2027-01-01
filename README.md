@@ -13,7 +13,7 @@ J.B. Speed School of Engineering
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a0merr05@louisville.edu)
 [![Microsoft Learn](https://img.shields.io/badge/MS_Learn-258FFA?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/andrewmerritt-3862/)
 
-[Security](#-security--open-source) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Other work](#-other-work) &nbsp;·&nbsp; [Certifications](#-honors--certifications) &nbsp;·&nbsp; [Stats](#-at-a-glance)
+[Security](#-security--open-source) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Other work](#-other-work) &nbsp;·&nbsp; [Certifications](#-honors--certifications) &nbsp;·&nbsp; [Stats](#-at-a-glance)
 
 </div>
 
@@ -21,11 +21,11 @@ J.B. Speed School of Engineering
 
 ### 👋 About Me
 
-**Cybersecurity**-focused CS student with a deep interest in **AI and autonomous agents** — I build systems that secure, automate, and reason on their own, like a research agent that trains models, reads its own results, and rewrites its next experiment with no human in the loop.
+I build **security tools** and **AI agents**: a Sigma-rule scanner on PyPI, intrusion detection for my own PCs, and a research agent that runs experiments, reads the results, and picks the next one by itself.
 
-CS student at the University of Louisville (**3.62 GPA**, graduating **December 2027**), shipping clean, secure software across security tooling, AI agents, and quantitative systems.
+Computer Science at the University of Louisville, **3.62 GPA**, graduating **December 2027**.
 
-📍 Louisville, KY area &nbsp;·&nbsp; 🔐 Cybersecurity &nbsp;·&nbsp; 🔭 Building AI agents & security tooling &nbsp;·&nbsp; 💼 Seeking a **Summer 2027** SWE internship &nbsp;·&nbsp; 🎯 Available full-time from **January 2028** — [reach out](mailto:a0merr05@louisville.edu)
+📍 Louisville, KY area &nbsp;·&nbsp; 💼 Seeking a **Summer 2027** SWE internship &nbsp;·&nbsp; 🎯 Available full-time from **January 2028** — [reach out](mailto:a0merr05@louisville.edu)
 
 ---
 
@@ -34,13 +34,10 @@ CS student at the University of Louisville (**3.62 GPA**, graduating **December 
 <div align="center">
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=py,cpp,c,cs,ts,js,java,mysql" alt="Python, C++, C, C#, TypeScript, JavaScript, Java, SQL" height="48" />
+<img src="https://skillicons.dev/icons?i=py,rust,cpp,c,cs,ts,js,java,mysql" alt="Python, Rust, C++, C, C#, TypeScript, JavaScript, Java, SQL" height="48" />
 
 **Frameworks &amp; Runtimes**<br>
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring" alt="React, Node.js, Express, Spring Boot" height="48" />
-
-**Expanding**<br>
-<img src="https://skillicons.dev/icons?i=rust" alt="Rust" height="48" />
 
 **AI / ML**<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
@@ -66,7 +63,14 @@ Detection-as-code CLI that scans logs against **Sigma rules** and pushes finding
 Host intrusion detection for a Linux desktop: an **eBPF** probe sees every outbound TCP connect with the command that made it, and anything outside the learned baseline raises an alert. Treats its own input as hostile: process names are sanitized, because one could otherwise [run a command through the status panel](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile).
 
 **[netwatch](https://github.com/a0merr/netwatch)** &nbsp;·&nbsp; `Rust` `Windows` `Linux`<br>
-Network monitor that learns which programs normally use the network, then alerts on new ones. It checks **who signed the program** on Windows and where its file lives on Linux, so a fake `chrome.exe` in Downloads or a `curl` in `/tmp` stands out.
+Network monitor that learns which programs normally use the network, then alerts on new ones. It checks **who signed the program** on Windows and where its file lives on Linux, so a fake `chrome.exe` in Downloads or a `curl` in `/tmp` stands out. For Python, and for Node and Bun on Windows, it also names the **script**, so trusting one doesn't trust them all.
+
+---
+
+### 💼 Experience
+
+**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map ↗**](https://a0merr.github.io/ohio-river-way-map/)<br>
+Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail. Audited public river access points in the field across **73 miles of the Ohio River** and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map). Also built the contact database and live dashboard used to coordinate outreach to partner organizations and towns.
 
 ---
 
@@ -153,18 +157,10 @@ Students request food privately and book a pickup; staff run the queue, stock an
 
 ---
 
-### 💼 Experience
-
-**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map ↗**](https://a0merr.github.io/ohio-river-way-map/)<br>
-Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail. Audited public river access points in the field across **73 miles of the Ohio River** and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map). Also built the contact database and live dashboard used to coordinate outreach to partner organizations and towns.
-
----
-
 ### 🔒 Other Work
 
-Cybersecurity is my academic focus — secure, production-minded engineering runs through everything I build. Most of my building is private:
+Some of what I build is private:
 
-- **Security-minded engineering** — auth, secrets handling, and hardened CI across my projects (JWT sessions, bcrypt, gitleaks scanning, dependency pinning)
 - **AI / agents** — a personal LLM-dev sandbox, an OpenJarvis voice-assistant fork, and a self-developing *Hearts of Iron IV* AI *(C#)*
 - **Quant** — prediction-market pricing analysis *(Python)*
 
