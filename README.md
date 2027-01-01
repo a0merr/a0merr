@@ -10,9 +10,10 @@ J.B. Speed School of Engineering
 [![Resume](https://img.shields.io/badge/Resume-PDF-2ea44f?style=flat&logo=adobeacrobatreader&logoColor=white)](Andrew_Merritt_Resume.pdf)
 [![Website](https://img.shields.io/badge/Website-a0merr.github.io-0b7366?style=flat&logo=googlechrome&logoColor=white)](https://a0merr.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrew-merritt-ab425537a)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/a0merr)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a0merr05@louisville.edu)
 [![Microsoft Learn](https://img.shields.io/badge/MS_Learn-258FFA?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/andrewmerritt-3862/)
+
+[Security](#-security--open-source) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Other work](#-other-work) &nbsp;·&nbsp; [Certifications](#-honors--certifications) &nbsp;·&nbsp; [Stats](#-at-a-glance)
 
 </div>
 
@@ -59,8 +60,13 @@ Contributed to **Sigma**, the open standard for SIEM detection rules used across
 **[siglint](https://github.com/a0merr/siglint)** &nbsp;·&nbsp; `Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` ↗**](https://pypi.org/project/siglint/)<br>
 Detection-as-code CLI that scans logs against **Sigma rules** and pushes findings into GitHub's **Security tab** via SARIF. Implements Sigma's condition grammar (`and/or/not`, `1 of selection_*`) and modifiers (`windash`, `cidr`, `re`…) — **99.2% of SigmaHQ's 3,161 rules load and validate**. Thresholds catch brute force per source IP; `--fail-on high` gates CI.
 
+<a href="https://github.com/a0merr/siglint"><img src="https://raw.githubusercontent.com/a0merr/siglint/main/assets/demo.gif" width="100%" alt="siglint demo: scanning two log files against Sigma rules, listing findings by severity, and exiting 1 to fail CI" /></a>
+
 **[secstatus](https://github.com/a0merr/secstatus)** &nbsp;·&nbsp; `Python` `eBPF` `Linux`<br>
 Host intrusion detection for a Linux desktop: an **eBPF** probe sees every outbound TCP connect with the command that made it, and anything outside the learned baseline raises an alert. Treats its own input as hostile: process names are sanitized, because one could otherwise [run a command through the status panel](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile).
+
+**[netwatch](https://github.com/a0merr/netwatch)** &nbsp;·&nbsp; `Rust` `Windows` `Linux`<br>
+Network monitor that learns which programs normally use the network, then alerts on new ones. It checks **who signed the program** on Windows and where its file lives on Linux, so a fake `chrome.exe` in Downloads or a `curl` in `/tmp` stands out.
 
 ---
 
@@ -73,6 +79,8 @@ Host intrusion detection for a Linux desktop: an **eBPF** probe sees every outbo
 #### 🏢 [Agent HQ](https://github.com/a0merr/agent-hq-public) &nbsp;·&nbsp; `JavaScript` `Cloudflare Workers` `three.js` &nbsp;·&nbsp; [**Live demo ↗**](https://agent-hq-demo.a0merr.workers.dev)
 A 3D office that shows what my AI agents and scheduled bots are doing: who's working, who's stuck, and who needs approval. A director agent writes briefs and hands out work, but **its tools can't ship code, spend money or send messages**. Runs on a Worker and D1 behind Cloudflare Access, with phone alerts for failures and missed runs.
 
+<a href="https://agent-hq-demo.a0merr.workers.dev"><img src="https://raw.githubusercontent.com/a0merr/agent-hq-public/main/docs/agent-hq.png" width="100%" alt="Agent HQ: a robot at its desk in the 3D office, its live terminal below, and a side panel listing its subagents and the rest of the team" /></a>
+
 </td>
 </tr>
 <tr>
@@ -80,6 +88,12 @@ A 3D office that shows what my AI agents and scheduled bots are doing: who's wor
 
 #### 🧪 [autolab](https://github.com/a0merr/autolab) &nbsp;·&nbsp; `Python` `LLM Agents` `Reproducible ML`
 An LLM agent that runs the whole ML research loop: hypothesis → experiment on **any model or task** → read results → next run. Every run is **versioned and replayable to the exact metric**; the demo drives a real search with **no API key, GPU, or training**.
+
+<details>
+<summary>Watch the demo</summary>
+<br>
+<a href="https://github.com/a0merr/autolab"><img src="https://raw.githubusercontent.com/a0merr/autolab/main/docs/demo.gif" width="100%" alt="autolab demo: 30 runs, a report with the search tree, then the best run replayed to the exact same accuracy" /></a>
+</details>
 
 </td>
 </tr>
