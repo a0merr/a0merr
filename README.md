@@ -13,7 +13,7 @@ J.B. Speed School of Engineering
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a0merr05@louisville.edu)
 [![Microsoft Learn](https://img.shields.io/badge/MS_Learn-258FFA?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/andrewmerritt-3862/)
 
-[Security](#-security--open-source) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Other work](#-other-work) &nbsp;·&nbsp; [Certifications](#-honors--certifications) &nbsp;·&nbsp; [Stats](#-at-a-glance)
+[Security](#-security--open-source) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Other work](#-other-work) &nbsp;·&nbsp; [Certifications](#-honors--certifications) &nbsp;·&nbsp; [Stats](#-at-a-glance)
 
 </div>
 
@@ -101,7 +101,12 @@ An LLM agent that runs the whole ML research loop: hypothesis → experiment on 
 <td width="50%" valign="top">
 
 #### 📉 [axiom-backtest](https://github.com/a0merr/axiom-backtest) &nbsp;·&nbsp; `Python` `Quant`
-Event-driven backtester built to answer one question honestly: *would this survive out-of-sample, after costs?* No-look-ahead flow, 4 slippage models, and **walk-forward validation as a first-class feature** — the same loop runs backtest and live.
+Event-driven backtester built to answer one question honestly: *would this survive out-of-sample, after costs?* No-look-ahead flow, 4 slippage models, and **walk-forward validation as a first-class feature** — the same loop runs backtest and live. Vectorized bar alignment made it **126× faster**.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a0merr/axiom-backtest/main/docs/walk-forward-dark.svg">
+  <img src="https://raw.githubusercontent.com/a0merr/axiom-backtest/main/docs/walk-forward-light.svg" width="100%" alt="Out-of-sample Sharpe ratio for ten half-year test windows, 2012 to 2016, averaging 0.81" />
+</picture>
 
 </td>
 <td width="50%" valign="top">
@@ -109,13 +114,15 @@ Event-driven backtester built to answer one question honestly: *would this survi
 #### 📓 [tradejournal](https://github.com/a0merr/tradejournal) &nbsp;·&nbsp; `Java 21` `Spring Boot` `React`
 Full-stack trade journal: Spring Boot REST API → normalized PostgreSQL → React/TS dashboard. **Flyway migrations, JWT auth, integration tests against real Postgres (Testcontainers)** — built like a team would run it.
 
+<a href="https://github.com/a0merr/tradejournal"><img src="https://raw.githubusercontent.com/a0merr/tradejournal/main/docs/dashboard.png" width="100%" alt="tradejournal dashboard with demo data: PnL and exposure cards, exposure chart, and positions table" /></a>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
 #### 🤖 [Auto-Research for SLMs](https://github.com/a0merr/auto-research-slm) &nbsp;·&nbsp; `PyTorch` `Anthropic API`
-The loop autolab grew out of — trains a small GPT, lets Claude read each run, rewrite hyperparameters, and re-run. **20+ self-directed iterations overnight**, with a live dashboard streaming loss curves and the agent's reasoning.
+The loop autolab grew out of — trains a small GPT, lets Claude read each run, rewrite hyperparameters, and re-run. **20 self-directed experiments overnight**, with a live dashboard streaming loss curves and the agent's reasoning.
 
 </td>
 <td width="50%" valign="top">
@@ -123,13 +130,33 @@ The loop autolab grew out of — trains a small GPT, lets Claude read each run, 
 #### 🕹️ [Terminal Arcade](https://github.com/a0merr/Arcade) &nbsp;·&nbsp; `Python` `Stdlib Only`
 Snake and Tetris on a custom ANSI engine with threaded input — Tetris has a 7-bag randomizer, ghost piece, hard drop, and next-piece preview. **Zero dependencies**, persistent high scores, cross-platform.
 
+<a href="https://github.com/a0merr/Arcade"><img src="https://raw.githubusercontent.com/a0merr/Arcade/main/docs/tetris.gif" width="100%" alt="Tetris running in the terminal, with a ghost piece and next-piece preview" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🥫 [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-) &nbsp;·&nbsp; `Express` `SQLite` `Team of 4`
+Students request food privately and book a pickup; staff run the queue, stock and donations. I was **project manager and built the staff side**: pickups, low-stock alerts and reports. The team finished every requirement, with **315 unit, integration, browser and accessibility tests**.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-"><img src="https://raw.githubusercontent.com/a0merr/University-Food-Pantry-CSE-350-/main/docs/final/images/app/app-09-staff-desk.png" width="100%" alt="Food pantry staff desk with demo data: the pickup queue and pickup slots" /></a>
+
 </td>
 </tr>
 </table>
 
-**Team project:** [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-) — a four-person class project where I was project manager and built the staff side: pickups, low-stock alerts and reports. Express, SQLite, and unit, browser and accessibility tests.
+**More:** [python-baseline](https://github.com/a0merr/python-baseline) · [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)
 
-**More:** [Ohio River Way map](https://github.com/a0merr/ohio-river-way-map) · [python-baseline](https://github.com/a0merr/python-baseline) · [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)
+---
+
+### 💼 Experience
+
+**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map ↗**](https://a0merr.github.io/ohio-river-way-map/)<br>
+Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail. Audited public river access points in the field across **73 miles of the Ohio River** and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map). Also built the contact database and live dashboard used to coordinate outreach to partner organizations and towns.
 
 ---
 
