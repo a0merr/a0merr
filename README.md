@@ -139,7 +139,7 @@ Cybersecurity is my academic focus — secure, production-minded engineering run
 
 - **Security-minded engineering** — auth, secrets handling, and hardened CI across my projects (JWT sessions, bcrypt, gitleaks scanning, dependency pinning)
 - **AI / agents** — a personal LLM-dev sandbox, an OpenJarvis voice-assistant fork, and a self-developing *Hearts of Iron IV* AI *(C#)*
-- **Quant** — sports-betting models, Polymarket/Kalshi odds-mispricing analysis, automated trading bots *(Python)*
+- **Quant** — prediction-market pricing analysis *(Python)*
 
 Happy to walk through any of these — [reach out](mailto:a0merr05@louisville.edu).
 
@@ -178,39 +178,12 @@ Happy to walk through any of these — [reach out](mailto:a0merr05@louisville.ed
 
 </details>
 
-<details>
-<summary><strong>Microsoft Learn training — 85 Badges · 17 Trophies · Level 10</strong> · Jun 2026</summary>
-
-<br>
-
-**Learning Paths** &nbsp;
-![GitHub Foundations](https://img.shields.io/badge/GitHub_Foundations-Microsoft_Learn-258FFA?style=flat&logo=github&logoColor=white)
-![GitHub Copilot Fundamentals](https://img.shields.io/badge/GitHub_Copilot_Fundamentals-Microsoft_Learn-258FFA?style=flat&logo=githubcopilot&logoColor=white)
-
-**GitHub** &nbsp;
-![Manage repository changes with pull requests](https://img.shields.io/badge/Pull_Requests-Microsoft_Learn-258FFA?style=flat&logo=github&logoColor=white)
-![Authenticate and authorize user identities](https://img.shields.io/badge/Auth_%26_Identity-Microsoft_Learn-258FFA?style=flat&logo=github&logoColor=white)
-![InnerSource](https://img.shields.io/badge/InnerSource-Microsoft_Learn-258FFA?style=flat&logo=github&logoColor=white)
-![GitHub Projects](https://img.shields.io/badge/GitHub_Projects-Microsoft_Learn-258FFA?style=flat&logo=github&logoColor=white)
-![Codespaces](https://img.shields.io/badge/Codespaces-Microsoft_Learn-258FFA?style=flat&logo=github&logoColor=white)
-![Code scanning](https://img.shields.io/badge/Code_Scanning-Microsoft_Learn-258FFA?style=flat&logo=github&logoColor=white)
-
-**GitHub Copilot** &nbsp;
-![Copilot with Python](https://img.shields.io/badge/Copilot_with_Python-Microsoft_Learn-258FFA?style=flat&logo=githubcopilot&logoColor=white)
-![Copilot with JavaScript](https://img.shields.io/badge/Copilot_with_JavaScript-Microsoft_Learn-258FFA?style=flat&logo=githubcopilot&logoColor=white)
-![Code reviews & PRs with Copilot](https://img.shields.io/badge/Copilot_Code_Reviews-Microsoft_Learn-258FFA?style=flat&logo=githubcopilot&logoColor=white)
-![Introduction to MCP Server](https://img.shields.io/badge/MCP_Server-Microsoft_Learn-258FFA?style=flat&logo=githubcopilot&logoColor=white)
-![Copilot Cloud Agent](https://img.shields.io/badge/Copilot_Cloud_Agent-Microsoft_Learn-258FFA?style=flat&logo=githubcopilot&logoColor=white)
-
-</details>
-
 ---
 
 ### 📊 At a Glance
 
 <div align="center">
 
-<img height="150" src="https://raw.githubusercontent.com/a0merr/a0merr/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats — stars, commits, PRs, and total contributions" />
 <img height="150" src="https://raw.githubusercontent.com/a0merr/a0merr/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
 <img height="150" src="https://raw.githubusercontent.com/a0merr/a0merr/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most-used languages by commits" />
 
