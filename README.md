@@ -40,11 +40,8 @@ Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open sta
 
 <a href="https://github.com/a0merr/siglint"><img src="https://raw.githubusercontent.com/a0merr/siglint/main/assets/demo.gif" width="100%" alt="siglint demo: scanning two log files against Sigma rules, listing findings by severity, and exiting 1 to fail CI" /></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+#### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
 
-#### [netwatch](https://github.com/a0merr/netwatch)
 `Rust` `Windows` `Linux`
 
 Learns which programs normally use your network, then alerts on new ones. It checks **who signed the program** on Windows and **where its file lives** on Linux, so an impostor stands out.
@@ -54,22 +51,16 @@ NEW  curl [/tmp/curl] 443 to 203.0.113.9
 NEW  System IN 445 from 192.168.1.20
 ```
 
-</td>
-<td width="50%" valign="top">
+#### [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; see every outbound connection on a Linux desktop
 
-#### [secstatus](https://github.com/a0merr/secstatus)
 `Python` `eBPF` `Linux`
 
-Intrusion detection for a Linux desktop. An **eBPF** probe sees every outbound TCP connection with the command behind it. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
+Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
 
 ```text
 THREAT      YELLOW
 OUTBOUND    1 (wget NL)
 ```
-
-</td>
-</tr>
-</table>
 
 **Open source:** [SigmaHQ/sigma #6080](https://github.com/SigmaHQ/sigma/pull/6080) pins and caches the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
 
