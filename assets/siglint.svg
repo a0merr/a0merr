@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 526" role="img" aria-labelledby="t d">
+  <title id="t">siglint scan</title>
+  <desc id="d">13 findings in two log files, listed by severity: 3 critical, 7 high, 3 medium. The command exits 1, which fails a CI build.</desc>
+  <style>
+    text { font: 17px ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace }
+    .x { fill: #d6dce5 } .d { fill: #7d8796 } .k { fill: #5eead4 } .v { fill: #fbbf24 } .c { fill: #ff8f85 } .m { fill: #8ab4f8 } .g { fill: #4ade80 }
+    .b { font-weight: 700 }
+  </style>
+  <rect x="1" y="1" width="878" height="524" rx="12" fill="#0d1116" stroke="#2a313c" stroke-width="2"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+  <text x="86" y="27" class="d" style="font-size:14px">siglint</text>
+  <path d="M2 43H878" stroke="#1f262f" stroke-width="2"/>
+  <text x="24" y="75" class="g">$</text>
+  <text x="44" y="75" class="x">siglint scan examples/auth.log examples/process_web.log -r rules --fail-on high</text>
+  <text x="24" y="100" class="x b">13 finding(s) in 2 files:</text>
+  <text x="24" y="125" class="d">LEVEL</text>
+  <text x="96" y="125" class="d">RULE</text>
+  <text x="490" y="125" class="d" text-anchor="end">COUNT</text>
+  <text x="524" y="125" class="d">WHERE / LINE</text>
+  <text x="24" y="150" class="c b">CRIT</text>
+  <text x="96" y="150" class="x">reverse_shell_devtcp</text>
+  <text x="490" y="150" class="x" text-anchor="end">1</text>
+  <text x="524" y="150" class="k">examples/process_web.log:1</text>
+  <text x="24" y="175" class="c b">CRIT</text>
+  <text x="96" y="175" class="x">suspicious_download_pipe_shell</text>
+  <text x="490" y="175" class="x" text-anchor="end">1</text>
+  <text x="524" y="175" class="k">examples/auth.log:10</text>
+  <text x="24" y="200" class="c b">CRIT</text>
+  <text x="96" y="200" class="x">uid0_account_created</text>
+  <text x="490" y="200" class="x" text-anchor="end">1</text>
+  <text x="524" y="200" class="k">examples/auth.log:9</text>
+  <text x="24" y="225" class="v b">HIGH</text>
+  <text x="96" y="225" class="x">log_tampering</text>
+  <text x="490" y="225" class="x" text-anchor="end">1</text>
+  <text x="524" y="225" class="k">examples/process_web.log:7</text>
+  <text x="24" y="250" class="v b">HIGH</text>
+  <text x="96" y="250" class="x">powershell_encoded_command</text>
+  <text x="490" y="250" class="x" text-anchor="end">1</text>
+  <text x="524" y="250" class="k">examples/process_web.log:2</text>
+  <text x="24" y="275" class="v b">HIGH</text>
+  <text x="96" y="275" class="x">powershell_encoded_command</text>
+  <text x="490" y="275" class="x" text-anchor="end">1</text>
+  <text x="524" y="275" class="k">examples/process_web.log:6</text>
+  <text x="24" y="300" class="v b">HIGH</text>
+  <text x="96" y="300" class="x">accepted_root_login</text>
+  <text x="490" y="300" class="x" text-anchor="end">1</text>
+  <text x="524" y="300" class="k">examples/auth.log:7</text>
+  <text x="24" y="325" class="v b">HIGH</text>
+  <text x="96" y="325" class="x">ssh_brute_force</text>
+  <text x="490" y="325" class="x" text-anchor="end">6</text>
+  <text x="524" y="325" class="k">203.0.113.9  (within 10s)</text>
+  <text x="24" y="350" class="v b">HIGH</text>
+  <text x="96" y="350" class="x">user_added_privileged_group</text>
+  <text x="490" y="350" class="x" text-anchor="end">1</text>
+  <text x="524" y="350" class="k">examples/process_web.log:5</text>
+  <text x="24" y="375" class="v b">HIGH</text>
+  <text x="96" y="375" class="x">web_sql_injection</text>
+  <text x="490" y="375" class="x" text-anchor="end">1</text>
+  <text x="524" y="375" class="k">examples/process_web.log:3</text>
+  <text x="24" y="400" class="m b">MED</text>
+  <text x="96" y="400" class="x">new_user_created</text>
+  <text x="490" y="400" class="x" text-anchor="end">1</text>
+  <text x="524" y="400" class="k">examples/auth.log:9</text>
+  <text x="24" y="425" class="m b">MED</text>
+  <text x="96" y="425" class="x">sudo_auth_failure</text>
+  <text x="490" y="425" class="x" text-anchor="end">1</text>
+  <text x="524" y="425" class="k">examples/auth.log:8</text>
+  <text x="24" y="450" class="m b">MED</text>
+  <text x="96" y="450" class="x">web_path_traversal</text>
+  <text x="490" y="450" class="x" text-anchor="end">1</text>
+  <text x="524" y="450" class="k">examples/process_web.log:4</text>
+  <text x="24" y="475" class="g">$</text>
+  <text x="44" y="475" class="x">echo exit=$LASTEXITCODE</text>
+  <text x="24" y="500" class="c b">exit=1</text>
+</svg>

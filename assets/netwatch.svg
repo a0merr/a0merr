@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-labelledby="t d">
+  <title id="t">netwatch alerts</title>
+  <desc id="d">Example alerts: an unsigned chrome.exe running from a downloads folder, an inbound connection on port 445, and a curl running from /tmp.</desc>
+  <style>
+    text { font: 18px ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace }
+    .x { fill: #d6dce5 } .d { fill: #7d8796 } .k { fill: #5eead4 } .v { fill: #fbbf24 } .c { fill: #ff8f85 } .m { fill: #8ab4f8 } .g { fill: #4ade80 }
+    .b { font-weight: 700 }
+  </style>
+  <rect x="1" y="1" width="558" height="298" rx="12" fill="#0d1116" stroke="#2a313c" stroke-width="2"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+  <text x="86" y="27" class="d" style="font-size:14px">netwatch watch</text>
+  <path d="M2 43H558" stroke="#1f262f" stroke-width="2"/>
+  <text x="24" y="78" class="d">Watching. Press Ctrl+C to stop.</text>
+  <text x="24" y="106" class="v b">NEW</text>
+  <text x="72" y="106" class="x b">chrome.exe</text>
+  <text x="186" y="106" class="c b">[NotSigned:</text>
+  <text x="72" y="134" class="c">c:\users\me\downloads\chrome.exe]</text>
+  <text x="72" y="162" class="k">443 to 203.0.113.9</text>
+  <text x="24" y="190" class="v b">NEW</text>
+  <text x="72" y="190" class="x b">System</text>
+  <text x="146" y="190" class="c b">IN</text>
+  <text x="72" y="218" class="k">445 from 192.168.1.20</text>
+  <text x="24" y="246" class="v b">NEW</text>
+  <text x="72" y="246" class="x b">curl</text>
+  <text x="126" y="246" class="c b">[/tmp/curl]</text>
+  <text x="72" y="274" class="k">443 to 203.0.113.9</text>
+</svg>

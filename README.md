@@ -21,62 +21,66 @@ I build tools that **catch what shouldn't be there**, and agents that **do real 
 
 <table>
 <tr>
-<td align="center" width="25%"><h3>99.2%</h3>of SigmaHQ's 3,161 detection rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
-<td align="center" width="25%"><h3>126×</h3>faster backtests in <a href="https://github.com/a0merr/axiom-backtest">axiom-backtest</a>, by vectorizing bar alignment</td>
-<td align="center" width="25%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a> I managed for a team of 4</td>
-<td align="center" width="25%"><h3>73 miles</h3>of Ohio River access points audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
+<td align="center" valign="top" width="50%"><h3>99.2%</h3>of SigmaHQ's 3,161 detection rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
+<td align="center" valign="top" width="50%"><h3>126×</h3>faster backtests in <a href="https://github.com/a0merr/axiom-backtest">axiom-backtest</a>, by vectorizing bar alignment</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a> I managed for a team of 4</td>
+<td align="center" valign="top" width="50%"><h3>73 miles</h3>of Ohio River access points audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
 </tr>
 </table>
 
----
+## 🔐 Security
 
-### 🔐 Security
+### [siglint](https://github.com/a0merr/siglint) &nbsp;·&nbsp; catch attacks in your logs, and fail the build when you do
 
-#### [siglint](https://github.com/a0merr/siglint) &nbsp;·&nbsp; catch attacks in your logs, and fail the build when you do
-
-`Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` ↗**](https://pypi.org/project/siglint/)
+`Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` →**](https://pypi.org/project/siglint/)
 
 Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It reads Sigma's real condition syntax, and counts events per source IP to catch brute force.
 
-<a href="https://github.com/a0merr/siglint"><img src="https://raw.githubusercontent.com/a0merr/siglint/main/assets/demo.gif" width="100%" alt="siglint demo: scanning two log files against Sigma rules, listing findings by severity, and exiting 1 to fail CI" /></a>
+<a href="https://github.com/a0merr/siglint"><img src="assets/siglint.svg" width="100%" alt="siglint scanning two log files: 13 findings listed by severity, from a reverse shell to an SSH brute force, then exit code 1 to fail the build" /></a>
 
-#### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
+It loads **3,136 of SigmaHQ's 3,161 rules**. &nbsp;[Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif)
+
+### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
+
+<a href="https://github.com/a0merr/netwatch"><img src="assets/netwatch.svg" align="right" width="380" alt="netwatch example alerts: an unsigned chrome.exe in a downloads folder, an inbound connection on port 445, and a curl running from /tmp" /></a>
 
 `Rust` `Windows` `Linux`
 
 Learns which programs normally use your network, then alerts on new ones. It checks **who signed the program** on Windows and **where its file lives** on Linux, so an impostor stands out.
 
-```text
-NEW  curl [/tmp/curl] 443 to 203.0.113.9
-NEW  System IN 445 from 192.168.1.20
-```
+Python runs everyone's scripts under one name, so it shows **which script** is behind the connection.
 
-#### [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; see every outbound connection on a Linux desktop
+<br clear="both">
+
+### [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; see every outbound connection on a Linux desktop
+
+<a href="https://github.com/a0merr/secstatus"><img src="assets/secstatus.svg" align="right" width="380" alt="secstatus example panel: threat level yellow, blocked connections, failed sign-ins, and one outbound connection by wget" /></a>
 
 `Python` `eBPF` `Linux`
 
-Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
+Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it.
 
-```text
-THREAT      YELLOW
-OUTBOUND    1 (wget NL)
-```
+The panel turns **yellow or red** when something new opens a port or calls out. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
 
-**Open source:** [SigmaHQ/sigma #6080](https://github.com/SigmaHQ/sigma/pull/6080) pins and caches the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
+<br clear="both">
 
----
+### [SigmaHQ/sigma #6080](https://github.com/SigmaHQ/sigma/pull/6080) &nbsp;·&nbsp; open source contribution
 
-### 🤖 AI Agents
+Pins and caches the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
 
-#### [Agent HQ](https://github.com/a0merr/agent-hq-public) &nbsp;·&nbsp; a live 3D office for your AI agents
+## 🤖 AI Agents
 
-`JavaScript` `Cloudflare Workers` `D1` `three.js` &nbsp;·&nbsp; [**Try the live demo ↗**](https://agent-hq-demo.a0merr.workers.dev) *(no sign-up)*
+### [Agent HQ](https://github.com/a0merr/agent-hq-public) &nbsp;·&nbsp; a live 3D office for your AI agents
+
+`JavaScript` `Cloudflare Workers` `D1` `three.js` &nbsp;·&nbsp; [**Try the live demo →**](https://agent-hq-demo.a0merr.workers.dev) *(no sign-up)*
 
 See who's working, who's stuck and who needs approval, and get a phone alert when a run fails or never happens. A director agent writes briefs and hands out work, but **its tools can't ship code, spend money or send messages**.
 
-<a href="https://agent-hq-demo.a0merr.workers.dev"><img src="https://raw.githubusercontent.com/a0merr/agent-hq-public/main/docs/agent-hq.png" width="100%" alt="Agent HQ: a robot at its desk in the 3D office, its live terminal below, and a side panel listing its subagents and the rest of the team" /></a>
+<a href="https://agent-hq-demo.a0merr.workers.dev"><img src="assets/agent-hq.png" width="100%" alt="Agent HQ: a neon 3D office seen from above, with agents at desks in each room, and an inbox of the ones that need approval or hit an error" /></a>
 
-#### [autolab](https://github.com/a0merr/autolab) &nbsp;·&nbsp; an agent that runs the research loop
+### [autolab](https://github.com/a0merr/autolab) &nbsp;·&nbsp; an agent that runs the research loop
 
 `Python` `LLM Agents` `Reproducible ML`
 
@@ -90,55 +94,53 @@ It grew out of [Auto-Research for SLMs](https://github.com/a0merr/auto-research-
 <a href="https://github.com/a0merr/autolab"><img src="https://raw.githubusercontent.com/a0merr/autolab/main/docs/demo.gif" width="100%" alt="autolab demo: 30 runs, a report with the search tree, then the best run replayed to the exact same accuracy" /></a>
 </details>
 
----
-
-### 📂 More Projects
+## 📂 More Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-#### [axiom-backtest](https://github.com/a0merr/axiom-backtest)
-`Python` `Quant`
-
-Tells you when a trading strategy is **overfit**. Realistic costs, no look-ahead, and walk-forward tests built in. Its own [case study](https://github.com/a0merr/axiom-backtest/blob/main/docs/CASE_STUDY.md) says plainly that the example strategy doesn't beat holding SPY.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a0merr/axiom-backtest/main/docs/walk-forward-dark.svg">
   <img src="https://raw.githubusercontent.com/a0merr/axiom-backtest/main/docs/walk-forward-light.svg" width="100%" alt="Out-of-sample Sharpe ratio for ten half-year test windows, 2012 to 2016, averaging 0.81" />
 </picture>
 
+### [axiom-backtest](https://github.com/a0merr/axiom-backtest)
+`Python` `Quant`
+
+Tells you when a trading strategy is **overfit**. Realistic costs, no look-ahead, and walk-forward tests built in. Its own [case study](https://github.com/a0merr/axiom-backtest/blob/main/docs/CASE_STUDY.md) says plainly that the example strategy doesn't beat holding SPY.
+
 </td>
 <td width="50%" valign="top">
 
-#### [tradejournal](https://github.com/a0merr/tradejournal)
+<a href="https://github.com/a0merr/tradejournal"><img src="assets/tradejournal.png" width="100%" alt="tradejournal dashboard with demo data: PnL and exposure cards above an exposure chart" /></a>
+
+### [tradejournal](https://github.com/a0merr/tradejournal)
 `Java 21` `Spring Boot` `PostgreSQL` `React`
 
 Turns a trading bot's fills into positions and performance you can review. On every commit, CI **builds the production image, boots it on real PostgreSQL, and signs in**.
-
-<a href="https://github.com/a0merr/tradejournal"><img src="https://raw.githubusercontent.com/a0merr/tradejournal/main/docs/dashboard.png" width="100%" alt="tradejournal dashboard with demo data: PnL and exposure cards, exposure chart, and positions table" /></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-)
+<a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-"><img src="assets/food-pantry.png" width="100%" alt="Food pantry staff desk with demo data: the pickup queue and pickup slots" /></a>
+
+### [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-)
 `Express` `SQLite` `Team of 4`
 
 Students request food privately and book a pickup. I was **project manager and built the staff side**: pickups, low-stock alerts and reports. We finished every requirement.
 
-<a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-"><img src="https://raw.githubusercontent.com/a0merr/University-Food-Pantry-CSE-350-/main/docs/final/images/app/app-09-staff-desk.png" width="100%" alt="Food pantry staff desk with demo data: the pickup queue and pickup slots" /></a>
-
 </td>
 <td width="50%" valign="top">
 
-#### [Terminal Arcade](https://github.com/a0merr/Arcade)
+<a href="https://github.com/a0merr/Arcade"><img src="assets/tetris.png" width="100%" alt="Two moments from a Tetris game in the terminal, with a ghost piece and next-piece preview" /></a>
+
+### [Terminal Arcade](https://github.com/a0merr/Arcade)
 `Python` `Zero dependencies`
 
 Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a ghost piece, hard drop and next-piece preview.
-
-<p align="center"><a href="https://github.com/a0merr/Arcade"><img src="https://raw.githubusercontent.com/a0merr/Arcade/main/docs/tetris.gif" width="70%" alt="Tetris running in the terminal, with a ghost piece and next-piece preview" /></a></p>
 
 </td>
 </tr>
@@ -147,19 +149,15 @@ Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a gh
 **Also public:** [python-baseline](https://github.com/a0merr/python-baseline) · [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)<br>
 **Private, happy to walk through:** a *Hearts of Iron IV* AI that develops itself *(C#)*, an OpenJarvis voice-assistant fork, an LLM sandbox, and prediction-market pricing analysis *(Python)*
 
----
+## 💼 Experience
 
-### 💼 Experience
-
-**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map ↗**](https://a0merr.github.io/ohio-river-way-map/)<br>
+**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map →**](https://a0merr.github.io/ohio-river-way-map/)<br>
 Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail
 
 - Audited public river access points in the field across **73 miles of the Ohio River**, and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map)
 - Built the contact database and live dashboard used to coordinate outreach to partner organizations and towns
 
----
-
-### 🧰 Toolkit
+## 🧰 Toolkit
 
 | | What I use | See it in |
 |---|---|---|
@@ -172,9 +170,7 @@ Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trai
 
 Also: C, C++, C# and SQL.
 
----
-
-### 🎓 Honors & Certifications
+## 🎓 Honors & Certifications
 
 - 🏅 **Dean's List:** Fall 2024, Fall 2025, Spring 2026
 - 👥 **First Year Leadership Program:** Top 10%
