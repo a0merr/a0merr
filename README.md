@@ -1,9 +1,11 @@
 <div align="center">
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero-light.svg" width="100%" alt="Andrew Merritt. Security tools and AI agents. Computer Science, University of Louisville. Open to Summer 2027 internships." />
 </picture>
+</p>
 
 [![Resume](https://img.shields.io/badge/Resume-PDF-2ea44f?style=flat&logo=adobeacrobatreader&logoColor=white)](Andrew_Merritt_Resume.pdf)
 [![Website](https://img.shields.io/badge/Website-a0merr.github.io-0b7366?style=flat&logo=googlechrome&logoColor=white)](https://a0merr.github.io)
@@ -166,7 +168,7 @@ Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trai
 
 ---
 
-### 🛠️ Toolkit
+### 🧰 Toolkit
 
 | | What I use | See it in |
 |---|---|---|

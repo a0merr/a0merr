@@ -18,7 +18,7 @@
   <text class="s" x="56" y="140" font-size="78" font-weight="750" letter-spacing="-2" fill="#101217">Andrew Merritt</text>
   <text class="s" x="58" y="200" font-size="36" font-weight="600" fill="#0b7366">Security tools &amp; AI agents</text>
   <text class="s" x="58" y="246" font-size="25" fill="#5c6270">Computer Science, University of Louisville</text>
-  <rect x="58" y="282" width="496" height="48" rx="24" fill="#e2f1ee" stroke="#0b7366"/>
+  <rect x="58" y="282" width="408" height="48" rx="24" fill="#e2f1ee" stroke="#0b7366"/>
   <circle cx="84" cy="306" r="6" fill="#0b7366"/>
   <text class="s" x="102" y="314" font-size="22" font-weight="600" fill="#101217">Open to Summer 2027 internships</text>
 
@@ -30,9 +30,9 @@
     <text x="714" y="126"><tspan class="k">title:</tspan><tspan class="x"> Andrew Merritt</tspan></text>
     <text x="714" y="155"><tspan class="k">status:</tspan><tspan class="v"> open-to-work</tspan></text>
     <text x="714" y="184"><tspan class="k">detection:</tspan></text>
-    <text x="714" y="213"><tspan class="k">  focus:</tspan><tspan class="x"> [security, ai-agents]</tspan></text>
-    <text x="714" y="242"><tspan class="k">  internship:</tspan><tspan class="x"> summer-2027</tspan></text>
-    <text x="714" y="271"><tspan class="k">  full_time:</tspan><tspan class="x"> jan-2028</tspan></text>
+    <text x="738" y="213"><tspan class="k">focus:</tspan><tspan class="x"> [security, ai-agents]</tspan></text>
+    <text x="738" y="242"><tspan class="k">internship:</tspan><tspan class="x"> summer-2027</tspan></text>
+    <text x="738" y="271"><tspan class="k">full_time:</tspan><tspan class="x"> jan-2028</tspan></text>
     <text x="714" y="300"><tspan class="k">level:</tspan><tspan class="v"> high</tspan></text>
   </g>
   <rect class="cursor" x="850" y="284" width="10" height="21" fill="#d6dce5"/>
