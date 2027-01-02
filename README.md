@@ -18,7 +18,7 @@
 
 I build tools that **catch what shouldn't be there**, and agents that **do real work without being able to do real damage**.
 
-I'm a Computer Science student at the University of Louisville (**3.62 GPA**, graduating **December 2027**), looking for a **Summer 2027 internship** in software engineering or security. Available full-time from **January 2028**.
+I'm a Computer Science student at the University of Louisville (**3.68 GPA**, graduating **December 2027**), looking for a **Summer 2027 internship** in software engineering or security. Available full-time from **January 2028**.
 
 ## 🔐 Security
 
