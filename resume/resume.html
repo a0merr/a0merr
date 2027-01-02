@@ -85,7 +85,10 @@
           Added per-source-IP sliding-window thresholds that catch brute force, e.g. 5 failed SSH
           logins in a minute.
         </li>
-        <li>Tested on 8.8 million public log events, with false alarms and misses published.</li>
+        <li>
+          Built-in rules raised 290 false alarms across 8.8 million public log events; caught 62% of SQL
+          injection and 26% of path traversal tests.
+        </li>
       </ul>
     </div>
 
@@ -217,9 +220,9 @@
       </div>
       <ul>
         <li>
-          Shipped an interactive map (JavaScript, Leaflet, Python data pipeline; ohio-river-way-map) of
+          With one teammate, shipped an interactive map (JavaScript, Leaflet, Python data pipeline; ohio-river-way-map) of
           public access points across 73 miles of the Ohio River Corridor (Milton to West Point, KY),
-          from field audits I ran of launch conditions, hazards, and amenities.
+          from field audits of launch conditions, hazards, and amenities.
         </li>
         <li>
           Built a stakeholder contact database and dashboard coordinating outreach across partner

@@ -26,7 +26,9 @@ I'm a Computer Science student at the University of Louisville (**3.68 GPA**, gr
 
 `Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**PyPI&nbsp;→**](https://pypi.org/project/siglint/)
 
-Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It loads **99.2% of SigmaHQ's 3,161 rules**, and counts events per source IP to catch brute force. Tested on 8.8 million public log events, with [false alarms and misses published](https://github.com/a0merr/siglint#accuracy).
+Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It loads **99.2% of SigmaHQ's 3,161 rules**, and counts events per source IP to catch brute force.
+
+Its built-in rules raised **290 false alarms across 8.8 million public log events**, and caught 62% of SQL injection and 26% of path traversal test attacks. [See what it misses →](https://github.com/a0merr/siglint#accuracy)
 
 <a href="https://github.com/a0merr/siglint"><img src="assets/siglint.svg" width="100%" alt="siglint scanning two log files: 13 findings listed by severity, from a reverse shell to an SSH brute force, then exit code 1 to fail the build" /></a>
 
@@ -168,7 +170,7 @@ Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a gh
 **Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map →**](https://a0merr.github.io/ohio-river-way-map/)<br>
 Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail
 
-- Built and shipped an [interactive map](https://github.com/a0merr/ohio-river-way-map) of public river access along **73 miles of the Ohio River**, in JavaScript and Leaflet, with a Python pipeline that rebuilds it from the audit spreadsheets
+- Built and shipped, with one teammate, an [interactive map](https://github.com/a0merr/ohio-river-way-map) of public river access along **73 miles of the Ohio River**, in JavaScript and Leaflet, with a Python pipeline that rebuilds it from the audit spreadsheets
 - Built the contact database and dashboard used to coordinate outreach to partner organizations and towns
 - Audited the access points in the field
 
