@@ -38,6 +38,8 @@ git clone https://github.com/a0merr/siglint
 siglint scan siglint/examples/auth.log
 ```
 
+Runs as a [GitHub Action](https://github.com/a0merr/siglint#github-action) too: `uses: a0merr/siglint@v0.5.0`
+
 [Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif) &nbsp;·&nbsp; [Read the rule parser →](https://github.com/a0merr/siglint/blob/main/src/siglint/condition.py)
 
 ### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
