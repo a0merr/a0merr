@@ -26,7 +26,7 @@ I'm a Computer Science student at the University of Louisville (**3.68 GPA**, gr
 
 `Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**PyPI&nbsp;→**](https://pypi.org/project/siglint/)
 
-Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It loads **99.2% of SigmaHQ's 3,161 rules**, and counts events per source IP to catch brute force.
+Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It loads **99.2% of SigmaHQ's 3,161 rules**, and counts events per source IP to catch brute force. Tested on 8.8 million public log events, with [false alarms and misses published](https://github.com/a0merr/siglint#accuracy).
 
 <a href="https://github.com/a0merr/siglint"><img src="assets/siglint.svg" width="100%" alt="siglint scanning two log files: 13 findings listed by severity, from a reverse shell to an SSH brute force, then exit code 1 to fail the build" /></a>
 
@@ -38,7 +38,7 @@ git clone https://github.com/a0merr/siglint
 siglint scan siglint/examples/auth.log
 ```
 
-Runs as a [GitHub Action](https://github.com/a0merr/siglint#github-action) too: `uses: a0merr/siglint@v0.5.0`
+Runs as a [GitHub Action](https://github.com/a0merr/siglint#github-action) too: `uses: a0merr/siglint@v0.6.0`
 
 [Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif) &nbsp;·&nbsp; [Read the rule parser →](https://github.com/a0merr/siglint/blob/main/src/siglint/condition.py)
 
