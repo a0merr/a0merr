@@ -21,10 +21,10 @@ I build tools that **catch what shouldn't be there**, and agents that **do real 
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><h3>99.2%</h3>of SigmaHQ's rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
-<td align="center" valign="top" width="25%"><h3>126×</h3>faster backtests in <a href="https://github.com/a0merr/axiom-backtest">axiom</a></td>
-<td align="center" valign="top" width="25%"><h3>315</h3>tests behind a <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">team web app</a></td>
-<td align="center" valign="top" width="25%"><h3>73 mi</h3>of river access <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
+<td align="center" valign="top" width="25%"><h3>99.2%</h3>of SigmaHQ's detection rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
+<td align="center" valign="top" width="25%"><h3>126×</h3>faster backtests by vectorizing bar alignment in <a href="https://github.com/a0merr/axiom-backtest">axiom-backtest</a></td>
+<td align="center" valign="top" width="25%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a> my team built</td>
+<td align="center" valign="top" width="25%"><h3>73 mi</h3>of Ohio River access points audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
 </tr>
 </table>
 
@@ -32,13 +32,13 @@ I build tools that **catch what shouldn't be there**, and agents that **do real 
 
 ### [siglint](https://github.com/a0merr/siglint) &nbsp;·&nbsp; catch attacks in your logs, and fail the build when you do
 
-`Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` ↗**](https://pypi.org/project/siglint/)
+`Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` →**](https://pypi.org/project/siglint/)
 
 Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It reads Sigma's real condition syntax, and counts events per source IP to catch brute force.
 
 <a href="https://github.com/a0merr/siglint"><img src="assets/siglint.svg" width="100%" alt="siglint scanning two log files: 13 findings listed by severity, from a reverse shell to an SSH brute force, then exit code 1 to fail the build" /></a>
 
-It loads **3,136 of SigmaHQ's 3,161 rules**. &nbsp;[Watch the demo ↗](https://github.com/a0merr/siglint/blob/main/assets/demo.gif)
+It loads **3,136 of SigmaHQ's 3,161 rules**. &nbsp;[Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif)
 
 ### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
 
@@ -58,17 +58,21 @@ Python runs everyone's scripts under one name, so it shows **which script** is b
 
 `Python` `eBPF` `Linux`
 
-Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
+Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it.
+
+The panel turns **yellow or red** when something new opens a port or calls out. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
 
 <br clear="both">
 
-**Open source:** [SigmaHQ/sigma #6080](https://github.com/SigmaHQ/sigma/pull/6080) pins and caches the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
+### [SigmaHQ/sigma #6080](https://github.com/SigmaHQ/sigma/pull/6080) &nbsp;·&nbsp; open source contribution
+
+Pins and caches the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
 
 ## 🤖 AI Agents
 
 ### [Agent HQ](https://github.com/a0merr/agent-hq-public) &nbsp;·&nbsp; a live 3D office for your AI agents
 
-`JavaScript` `Cloudflare Workers` `D1` `three.js` &nbsp;·&nbsp; [**Try the live demo ↗**](https://agent-hq-demo.a0merr.workers.dev) *(no sign-up)*
+`JavaScript` `Cloudflare Workers` `D1` `three.js` &nbsp;·&nbsp; [**Try the live demo →**](https://agent-hq-demo.a0merr.workers.dev) *(no sign-up)*
 
 See who's working, who's stuck and who needs approval, and get a phone alert when a run fails or never happens. A director agent writes briefs and hands out work, but **its tools can't ship code, spend money or send messages**.
 
@@ -145,7 +149,7 @@ Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a gh
 
 ## 💼 Experience
 
-**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map ↗**](https://a0merr.github.io/ohio-river-way-map/)<br>
+**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map →**](https://a0merr.github.io/ohio-river-way-map/)<br>
 Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail
 
 - Audited public river access points in the field across **73 miles of the Ohio River**, and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map)
