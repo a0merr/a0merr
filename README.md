@@ -11,13 +11,16 @@
 [![Website](https://img.shields.io/badge/Website-a0merr.github.io-0b7366?style=flat&logo=googlechrome&logoColor=white)](https://a0merr.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrew-merritt-ab425537a)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a0merr05@louisville.edu)
-[![Microsoft Learn](https://img.shields.io/badge/MS_Learn-258FFA?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/andrewmerritt-3862/)
 
-[Security](#-security) &nbsp;·&nbsp; [AI agents](#-ai-agents) &nbsp;·&nbsp; [More projects](#-more-projects) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Toolkit](#-toolkit) &nbsp;·&nbsp; [Certifications](#-honors--certifications)
+[Start here](#-start-here) &nbsp;·&nbsp; [Security](#-security) &nbsp;·&nbsp; [AI agents](#-ai-agents) &nbsp;·&nbsp; [More projects](#-more-projects) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Toolkit](#-toolkit) &nbsp;·&nbsp; [Certifications](#-honors--certifications)
 
 </div>
 
-I build tools that **catch what shouldn't be there**, and agents that **do real work without being able to do real damage**. I'm a Computer Science student at the University of Louisville (**3.62 GPA**, graduating **December 2027**), looking for a **Summer 2027 internship** and available full-time from **January 2028**.
+I build tools that **catch what shouldn't be there**, and agents that **do real work without being able to do real damage**.
+
+- **Looking for:** a **Summer 2027** internship in software engineering or security, and full-time work from **January 2028**
+- **Studying:** Computer Science (B.A.) at the University of Louisville, **3.62 GPA**, graduating **December 2027**
+- **Based in:** the Louisville, Kentucky area
 
 <table>
 <tr>
@@ -30,6 +33,16 @@ I build tools that **catch what shouldn't be there**, and agents that **do real 
 </tr>
 </table>
 
+## 🧭 Start here
+
+| If you want to | Go to |
+|---|---|
+| **Decide whether to interview me** | [Resume](Andrew_Merritt_Resume.pdf) (one page), then [Experience](#-experience) |
+| **Click on something that works** | [Agent HQ demo](https://agent-hq-demo.a0merr.workers.dev) or the [Ohio River map](https://a0merr.github.io/ohio-river-way-map/), both in your browser with no sign-up |
+| **Run something** | [siglint](#siglint--catch-attacks-in-your-logs-and-fail-the-build-when-you-do), three commands on Windows, macOS or Linux |
+| **Read my code** | siglint's [condition parser](https://github.com/a0merr/siglint/blob/main/src/siglint/condition.py), a short recursive-descent parser for Sigma's rule language |
+| **See how I think** | [Why a security monitor can't trust its own input](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), or a [case study](https://github.com/a0merr/axiom-backtest/blob/main/docs/CASE_STUDY.md) where my own example strategy loses to just holding SPY |
+
 ## 🔐 Security
 
 ### [siglint](https://github.com/a0merr/siglint) &nbsp;·&nbsp; catch attacks in your logs, and fail the build when you do
@@ -40,13 +53,21 @@ Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open sta
 
 <a href="https://github.com/a0merr/siglint"><img src="assets/siglint.svg" width="100%" alt="siglint scanning two log files: 13 findings listed by severity, from a reverse shell to an SSH brute force, then exit code 1 to fail the build" /></a>
 
-It loads **3,136 of SigmaHQ's 3,161 rules**. &nbsp;[Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif)
+Try it on the sample log. It comes with 15 rules, so there's nothing to set up:
+
+```bash
+pip install siglint
+git clone https://github.com/a0merr/siglint
+siglint scan siglint/examples/auth.log
+```
+
+[Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif)
 
 ### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
 
 <a href="https://github.com/a0merr/netwatch"><img src="assets/netwatch.svg" align="right" width="380" alt="netwatch example alerts: an unsigned chrome.exe in a downloads folder, an inbound connection on port 445, and a curl running from /tmp" /></a>
 
-`Rust` `Windows` `Linux`
+`Rust` `Windows` `Linux` &nbsp;·&nbsp; [**Install →**](https://github.com/a0merr/netwatch#install-on-windows)
 
 Learns which programs normally use your network, then alerts on new ones. It checks **who signed the program** on Windows and **where its file lives** on Linux, so an impostor stands out.
 
@@ -58,7 +79,7 @@ Python runs everyone's scripts under one name, so it shows **which script** is b
 
 <a href="https://github.com/a0merr/secstatus"><img src="assets/secstatus.svg" align="right" width="380" alt="secstatus example panel: threat level yellow, blocked connections, failed sign-ins, and one outbound connection by wget" /></a>
 
-`Python` `eBPF` `Linux`
+`Python` `eBPF` `Linux` &nbsp;·&nbsp; [**Install →**](https://github.com/a0merr/secstatus#install)
 
 Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it.
 
@@ -84,13 +105,23 @@ See who's working, who's stuck and who needs approval, and get a phone alert whe
 
 `Python` `LLM Agents` `Reproducible ML`
 
-It forms a hypothesis, runs the experiment, reads the result and picks the next one, on any model or task. Every run is versioned and **replays to the exact same metric**. The demo needs no API key or GPU.
+It forms a hypothesis, runs the experiment, reads the result and picks the next one, on any model or task. Every run is versioned and **replays to the exact same metric**.
 
 It grew out of [Auto-Research for SLMs](https://github.com/a0merr/auto-research-slm), where Claude ran **20 experiments overnight** on a small GPT, choosing each one from the last result.
 
 <details>
-<summary><b>Watch the autolab demo</b></summary>
+<summary><b>Watch or run the autolab demo</b></summary>
 <br>
+
+No API key or GPU needed: the demo uses a built-in random agent in place of the LLM.
+
+```bash
+git clone https://github.com/a0merr/autolab
+cd autolab
+pip install -e .
+python quickstart.py
+```
+
 <a href="https://github.com/a0merr/autolab"><img src="https://raw.githubusercontent.com/a0merr/autolab/main/docs/demo.gif" width="100%" alt="autolab demo: 30 runs, a report with the search tree, then the best run replayed to the exact same accuracy" /></a>
 </details>
 
@@ -146,7 +177,8 @@ Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a gh
 </tr>
 </table>
 
-**Also public:** [python-baseline](https://github.com/a0merr/python-baseline) · [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)<br>
+**Also public:** [python-baseline](https://github.com/a0merr/python-baseline), a Python project template with tests, CI and Docker<br>
+**Archived:** [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)<br>
 **Private, happy to walk through:** a *Hearts of Iron IV* AI that develops itself *(C#)*, an OpenJarvis voice-assistant fork, an LLM sandbox, and prediction-market pricing analysis *(Python)*
 
 ## 💼 Experience
@@ -166,6 +198,7 @@ Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trai
 | **AI / ML** | Python, PyTorch, Anthropic API | [autolab](https://github.com/a0merr/autolab), [auto-research-slm](https://github.com/a0merr/auto-research-slm) |
 | **Backend** | Java 21, Spring Boot, PostgreSQL, Node.js, Express, SQLite | [tradejournal](https://github.com/a0merr/tradejournal), [food pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-) |
 | **Web** | JavaScript, TypeScript, React, three.js, Cloudflare Workers | [Agent HQ](https://github.com/a0merr/agent-hq-public), [tradejournal](https://github.com/a0merr/tradejournal) |
+| **Delivery** | Docker, GitHub Actions, Testcontainers | [tradejournal](https://github.com/a0merr/tradejournal), [python-baseline](https://github.com/a0merr/python-baseline) |
 | **Data** | NumPy, Pandas | [axiom-backtest](https://github.com/a0merr/axiom-backtest) |
 
 Also: C, C++, C# and SQL.
@@ -175,7 +208,7 @@ Also: C, C++, C# and SQL.
 - 🏅 **Dean's List:** Fall 2024, Fall 2025, Spring 2026
 - 👥 **First Year Leadership Program:** Top 10%
 - 🤖 **Anthropic:** 17 credentials across Claude, the Claude API, MCP and agents
-- ☁️ **Google Cloud:** 3 GenAI/LLM badges &nbsp;·&nbsp; **Microsoft Learn:** Level 10, with 85 badges and 17 trophies
+- ☁️ **Google Cloud:** 3 GenAI/LLM badges &nbsp;·&nbsp; **[Microsoft Learn](https://learn.microsoft.com/en-us/users/andrewmerritt-3862/):** Level 10, with 85 badges and 17 trophies
 
 <details>
 <summary>Verify the 17 Anthropic credentials ↗</summary>
