@@ -21,10 +21,10 @@ I build tools that **catch what shouldn't be there**, and agents that **do real 
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><h3>99.2%</h3>of SigmaHQ's detection rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
-<td align="center" valign="top" width="25%"><h3>126×</h3>faster backtests by vectorizing bar alignment in <a href="https://github.com/a0merr/axiom-backtest">axiom-backtest</a></td>
-<td align="center" valign="top" width="25%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a> my team built</td>
-<td align="center" valign="top" width="25%"><h3>73 mi</h3>of Ohio River access points audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
+<td align="center" valign="top" width="25%"><h3>99.2%</h3>of SigmaHQ's 3,161 rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
+<td align="center" valign="top" width="25%"><h3>126×</h3>faster backtests in my <a href="https://github.com/a0merr/axiom-backtest">axiom engine</a></td>
+<td align="center" valign="top" width="25%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a></td>
+<td align="center" valign="top" width="25%"><h3>73 mi</h3>of river access audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
 </tr>
 </table>
 
@@ -42,7 +42,7 @@ It loads **3,136 of SigmaHQ's 3,161 rules**. &nbsp;[Watch the demo →](https://
 
 ### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
 
-<a href="https://github.com/a0merr/netwatch"><img src="assets/netwatch.svg" align="right" width="430" alt="netwatch example alerts: an unsigned chrome.exe in a downloads folder, an inbound connection on port 445, and a curl running from /tmp" /></a>
+<a href="https://github.com/a0merr/netwatch"><img src="assets/netwatch.svg" align="right" width="380" alt="netwatch example alerts: an unsigned chrome.exe in a downloads folder, an inbound connection on port 445, and a curl running from /tmp" /></a>
 
 `Rust` `Windows` `Linux`
 
@@ -54,7 +54,7 @@ Python runs everyone's scripts under one name, so it shows **which script** is b
 
 ### [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; see every outbound connection on a Linux desktop
 
-<a href="https://github.com/a0merr/secstatus"><img src="assets/secstatus.svg" align="right" width="430" alt="secstatus example panel: threat level yellow, blocked connections, failed sign-ins, and one outbound connection by wget" /></a>
+<a href="https://github.com/a0merr/secstatus"><img src="assets/secstatus.svg" align="right" width="380" alt="secstatus example panel: threat level yellow, blocked connections, failed sign-ins, and one outbound connection by wget" /></a>
 
 `Python` `eBPF` `Linux`
 
