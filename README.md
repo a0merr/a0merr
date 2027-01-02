@@ -143,7 +143,7 @@ Students request food privately and book a pickup. I was **project manager and b
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/a0merr/Arcade"><img src="assets/tetris.png" width="100%" alt="Two moments from a Tetris game in the terminal, with a ghost piece and next-piece preview" /></a>
+<a href="https://github.com/a0merr/Arcade"><img src="assets/tetris.gif" width="100%" alt="A Tetris game playing in the terminal: pieces fall and lock into place, with a ghost piece and next-piece preview" /></a>
 
 ### [Terminal Arcade](https://github.com/a0merr/Arcade)
 `Python` `Zero dependencies`
