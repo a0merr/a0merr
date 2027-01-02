@@ -1,11 +1,11 @@
 <div align="center">
 
-# Andrew Merritt
-
-**Computer Science Student — University of Louisville**<br>
-J.B. Speed School of Engineering
-
-[![Roles Andrew works on: Computer Science Student, Cybersecurity Focus, AI & Agents, seeking a Summer 2027 internship, available full-time from January 2028](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Cybersecurity+Focus;AI+%26+Agents;Seeking+a+Summer+2027+Internship;Full-Time+from+January+2028)](https://github.com/a0merr)
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Andrew Merritt. Security tools and AI agents. Computer Science, University of Louisville. Open to Summer 2027 internships." />
+</picture>
+</p>
 
 [![Resume](https://img.shields.io/badge/Resume-PDF-2ea44f?style=flat&logo=adobeacrobatreader&logoColor=white)](Andrew_Merritt_Resume.pdf)
 [![Website](https://img.shields.io/badge/Website-a0merr.github.io-0b7366?style=flat&logo=googlechrome&logoColor=white)](https://a0merr.github.io)
@@ -13,99 +13,95 @@ J.B. Speed School of Engineering
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a0merr05@louisville.edu)
 [![Microsoft Learn](https://img.shields.io/badge/MS_Learn-258FFA?style=flat&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/andrewmerritt-3862/)
 
-[Security](#-security--open-source) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Projects](#-featured-projects) &nbsp;·&nbsp; [Other work](#-other-work) &nbsp;·&nbsp; [Certifications](#-honors--certifications) &nbsp;·&nbsp; [Stats](#-at-a-glance)
+[Security](#-security) &nbsp;·&nbsp; [AI agents](#-ai-agents) &nbsp;·&nbsp; [More projects](#-more-projects) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Toolkit](#-toolkit) &nbsp;·&nbsp; [Certifications](#-honors--certifications)
 
 </div>
 
----
-
-### 👋 About Me
-
-I build **security tools** and **AI agents**: a Sigma-rule scanner on PyPI, intrusion detection for my own PCs, and a research agent that runs experiments, reads the results, and picks the next one by itself.
-
-Computer Science at the University of Louisville, **3.62 GPA**, graduating **December 2027**.
-
-📍 Louisville, KY area &nbsp;·&nbsp; 💼 Seeking a **Summer 2027** SWE internship &nbsp;·&nbsp; 🎯 Available full-time from **January 2028** — [reach out](mailto:a0merr05@louisville.edu)
-
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=py,rust,cpp,c,cs,ts,js,java,mysql" alt="Python, Rust, C++, C, C#, TypeScript, JavaScript, Java, SQL" height="48" />
-
-**Frameworks &amp; Runtimes**<br>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,spring" alt="React, Node.js, Express, Spring Boot" height="48" />
-
-**AI / ML**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Anthropic API](https://img.shields.io/badge/Anthropic_API-191919?style=flat&logo=anthropic&logoColor=white)
-
-</div>
-
----
-
-### 🔐 Security & Open Source
-
-**[SigmaHQ/sigma](https://github.com/SigmaHQ/sigma)** — [PR #6080](https://github.com/SigmaHQ/sigma/pull/6080) *· open, one approval so far, needs a second*<br>
-Contributed to **Sigma**, the open standard for SIEM detection rules used across blue teams and threat-detection pipelines. Pinned CI test/validation deps into dedicated requirements files and added `pip` caching to the test workflow — an unrelated upstream release can't break contributor PRs, and CI stops re-downloading each run. Validated locally (Python 3.14): tests pass, `sigma check` clean, no detection rules touched.
-
-**[siglint](https://github.com/a0merr/siglint)** &nbsp;·&nbsp; `Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` ↗**](https://pypi.org/project/siglint/)<br>
-Detection-as-code CLI that scans logs against **Sigma rules** and pushes findings into GitHub's **Security tab** via SARIF. Implements Sigma's condition grammar (`and/or/not`, `1 of selection_*`) and modifiers (`windash`, `cidr`, `re`…) — **99.2% of SigmaHQ's 3,161 rules load and validate**. Thresholds catch brute force per source IP; `--fail-on high` gates CI.
-
-<a href="https://github.com/a0merr/siglint"><img src="https://raw.githubusercontent.com/a0merr/siglint/main/assets/demo.gif" width="100%" alt="siglint demo: scanning two log files against Sigma rules, listing findings by severity, and exiting 1 to fail CI" /></a>
-
-**[secstatus](https://github.com/a0merr/secstatus)** &nbsp;·&nbsp; `Python` `eBPF` `Linux`<br>
-Host intrusion detection for a Linux desktop: an **eBPF** probe sees every outbound TCP connect with the command that made it, and anything outside the learned baseline raises an alert. Treats its own input as hostile: process names are sanitized, because one could otherwise [run a command through the status panel](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile).
-
-**[netwatch](https://github.com/a0merr/netwatch)** &nbsp;·&nbsp; `Rust` `Windows` `Linux`<br>
-Network monitor that learns which programs normally use the network, then alerts on new ones. It checks **who signed the program** on Windows and where its file lives on Linux, so a fake `chrome.exe` in Downloads or a `curl` in `/tmp` stands out. For Python, and for Node and Bun on Windows, it also names the **script**, so trusting one doesn't trust them all.
-
----
-
-### 💼 Experience
-
-**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map ↗**](https://a0merr.github.io/ohio-river-way-map/)<br>
-Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail. Audited public river access points in the field across **73 miles of the Ohio River** and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map). Also built the contact database and live dashboard used to coordinate outreach to partner organizations and towns.
-
----
-
-### 📂 Featured Projects
+I build tools that **catch what shouldn't be there**, and agents that **do real work without being able to do real damage**. I'm a Computer Science student at the University of Louisville (**3.62 GPA**, graduating **December 2027**), looking for a **Summer 2027 internship** and available full-time from **January 2028**.
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td align="center" width="25%"><h3>99.2%</h3>of SigmaHQ's 3,161 detection rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
+<td align="center" width="25%"><h3>126×</h3>faster backtests in <a href="https://github.com/a0merr/axiom-backtest">axiom-backtest</a>, by vectorizing bar alignment</td>
+<td align="center" width="25%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a> I managed for a team of 4</td>
+<td align="center" width="25%"><h3>73 miles</h3>of Ohio River access points audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
+</tr>
+</table>
 
-#### 🏢 [Agent HQ](https://github.com/a0merr/agent-hq-public) &nbsp;·&nbsp; `JavaScript` `Cloudflare Workers` `three.js` &nbsp;·&nbsp; [**Live demo ↗**](https://agent-hq-demo.a0merr.workers.dev)
-A 3D office that shows what my AI agents and scheduled bots are doing: who's working, who's stuck, and who needs approval. A director agent writes briefs and hands out work, but **its tools can't ship code, spend money or send messages**. Runs on a Worker and D1 behind Cloudflare Access, with phone alerts for failures and missed runs.
+---
+
+### 🔐 Security
+
+#### [siglint](https://github.com/a0merr/siglint) &nbsp;·&nbsp; catch attacks in your logs, and fail the build when you do
+
+`Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` ↗**](https://pypi.org/project/siglint/)
+
+Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It reads Sigma's real condition syntax, and counts events per source IP to catch brute force.
+
+<a href="https://github.com/a0merr/siglint"><img src="https://raw.githubusercontent.com/a0merr/siglint/main/assets/demo.gif" width="100%" alt="siglint demo: scanning two log files against Sigma rules, listing findings by severity, and exiting 1 to fail CI" /></a>
+
+#### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
+
+`Rust` `Windows` `Linux`
+
+Learns which programs normally use your network, then alerts on new ones. It checks **who signed the program** on Windows and **where its file lives** on Linux, so an impostor stands out.
+
+```text
+NEW  curl [/tmp/curl] 443 to 203.0.113.9
+NEW  System IN 445 from 192.168.1.20
+```
+
+#### [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; see every outbound connection on a Linux desktop
+
+`Python` `eBPF` `Linux`
+
+Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
+
+```text
+THREAT      YELLOW
+OUTBOUND    1 (wget NL)
+```
+
+**Open source:** [SigmaHQ/sigma #6080](https://github.com/SigmaHQ/sigma/pull/6080) pins and caches the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
+
+---
+
+### 🤖 AI Agents
+
+#### [Agent HQ](https://github.com/a0merr/agent-hq-public) &nbsp;·&nbsp; a live 3D office for your AI agents
+
+`JavaScript` `Cloudflare Workers` `D1` `three.js` &nbsp;·&nbsp; [**Try the live demo ↗**](https://agent-hq-demo.a0merr.workers.dev) *(no sign-up)*
+
+See who's working, who's stuck and who needs approval, and get a phone alert when a run fails or never happens. A director agent writes briefs and hands out work, but **its tools can't ship code, spend money or send messages**.
 
 <a href="https://agent-hq-demo.a0merr.workers.dev"><img src="https://raw.githubusercontent.com/a0merr/agent-hq-public/main/docs/agent-hq.png" width="100%" alt="Agent HQ: a robot at its desk in the 3D office, its live terminal below, and a side panel listing its subagents and the rest of the team" /></a>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+#### [autolab](https://github.com/a0merr/autolab) &nbsp;·&nbsp; an agent that runs the research loop
 
-#### 🧪 [autolab](https://github.com/a0merr/autolab) &nbsp;·&nbsp; `Python` `LLM Agents` `Reproducible ML`
-An LLM agent that runs the whole ML research loop: hypothesis → experiment on **any model or task** → read results → next run. Every run is **versioned and replayable to the exact metric**; the demo drives a real search with **no API key, GPU, or training**.
+`Python` `LLM Agents` `Reproducible ML`
+
+It forms a hypothesis, runs the experiment, reads the result and picks the next one, on any model or task. Every run is versioned and **replays to the exact same metric**. The demo needs no API key or GPU.
+
+It grew out of [Auto-Research for SLMs](https://github.com/a0merr/auto-research-slm), where Claude ran **20 experiments overnight** on a small GPT, choosing each one from the last result.
 
 <details>
-<summary>Watch the demo</summary>
+<summary><b>Watch the autolab demo</b></summary>
 <br>
 <a href="https://github.com/a0merr/autolab"><img src="https://raw.githubusercontent.com/a0merr/autolab/main/docs/demo.gif" width="100%" alt="autolab demo: 30 runs, a report with the search tree, then the best run replayed to the exact same accuracy" /></a>
 </details>
 
-</td>
-</tr>
+---
+
+### 📂 More Projects
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-#### 📉 [axiom-backtest](https://github.com/a0merr/axiom-backtest) &nbsp;·&nbsp; `Python` `Quant`
-Event-driven backtester built to answer one question honestly: *would this survive out-of-sample, after costs?* No-look-ahead flow, 4 slippage models, and **walk-forward validation as a first-class feature** — the same loop runs backtest and live. Vectorized bar alignment made it **126× faster**.
+#### [axiom-backtest](https://github.com/a0merr/axiom-backtest)
+`Python` `Quant`
+
+Tells you when a trading strategy is **overfit**. Realistic costs, no look-ahead, and walk-forward tests built in. Its own [case study](https://github.com/a0merr/axiom-backtest/blob/main/docs/CASE_STUDY.md) says plainly that the example strategy doesn't beat holding SPY.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a0merr/axiom-backtest/main/docs/walk-forward-dark.svg">
@@ -115,8 +111,10 @@ Event-driven backtester built to answer one question honestly: *would this survi
 </td>
 <td width="50%" valign="top">
 
-#### 📓 [tradejournal](https://github.com/a0merr/tradejournal) &nbsp;·&nbsp; `Java 21` `Spring Boot` `React`
-Full-stack trade journal: Spring Boot REST API → normalized PostgreSQL → React/TS dashboard. **Flyway migrations, JWT auth, integration tests against real Postgres (Testcontainers)** — built like a team would run it.
+#### [tradejournal](https://github.com/a0merr/tradejournal)
+`Java 21` `Spring Boot` `PostgreSQL` `React`
+
+Turns a trading bot's fills into positions and performance you can review. On every commit, CI **builds the production image, boots it on real PostgreSQL, and signs in**.
 
 <a href="https://github.com/a0merr/tradejournal"><img src="https://raw.githubusercontent.com/a0merr/tradejournal/main/docs/dashboard.png" width="100%" alt="tradejournal dashboard with demo data: PnL and exposure cards, exposure chart, and positions table" /></a>
 
@@ -125,54 +123,63 @@ Full-stack trade journal: Spring Boot REST API → normalized PostgreSQL → Rea
 <tr>
 <td width="50%" valign="top">
 
-#### 🤖 [Auto-Research for SLMs](https://github.com/a0merr/auto-research-slm) &nbsp;·&nbsp; `PyTorch` `Anthropic API`
-The loop autolab grew out of — trains a small GPT, lets Claude read each run, rewrite hyperparameters, and re-run. **20 self-directed experiments overnight**, with a live dashboard streaming loss curves and the agent's reasoning.
+#### [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-)
+`Express` `SQLite` `Team of 4`
 
-</td>
-<td width="50%" valign="top">
-
-#### 🕹️ [Terminal Arcade](https://github.com/a0merr/Arcade) &nbsp;·&nbsp; `Python` `Stdlib Only`
-Snake and Tetris on a custom ANSI engine with threaded input — Tetris has a 7-bag randomizer, ghost piece, hard drop, and next-piece preview. **Zero dependencies**, persistent high scores, cross-platform.
-
-<a href="https://github.com/a0merr/Arcade"><img src="https://raw.githubusercontent.com/a0merr/Arcade/main/docs/tetris.gif" width="100%" alt="Tetris running in the terminal, with a ghost piece and next-piece preview" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🥫 [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-) &nbsp;·&nbsp; `Express` `SQLite` `Team of 4`
-Students request food privately and book a pickup; staff run the queue, stock and donations. I was **project manager and built the staff side**: pickups, low-stock alerts and reports. The team finished every requirement, with **315 unit, integration, browser and accessibility tests**.
-
-</td>
-<td width="50%" valign="top">
+Students request food privately and book a pickup. I was **project manager and built the staff side**: pickups, low-stock alerts and reports. We finished every requirement.
 
 <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-"><img src="https://raw.githubusercontent.com/a0merr/University-Food-Pantry-CSE-350-/main/docs/final/images/app/app-09-staff-desk.png" width="100%" alt="Food pantry staff desk with demo data: the pickup queue and pickup slots" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+#### [Terminal Arcade](https://github.com/a0merr/Arcade)
+`Python` `Zero dependencies`
+
+Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a ghost piece, hard drop and next-piece preview.
+
+<p align="center"><a href="https://github.com/a0merr/Arcade"><img src="https://raw.githubusercontent.com/a0merr/Arcade/main/docs/tetris.gif" width="70%" alt="Tetris running in the terminal, with a ghost piece and next-piece preview" /></a></p>
 
 </td>
 </tr>
 </table>
 
-**More:** [python-baseline](https://github.com/a0merr/python-baseline) · [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)
+**Also public:** [python-baseline](https://github.com/a0merr/python-baseline) · [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)<br>
+**Private, happy to walk through:** a *Hearts of Iron IV* AI that develops itself *(C#)*, an OpenJarvis voice-assistant fork, an LLM sandbox, and prediction-market pricing analysis *(Python)*
 
 ---
 
-### 🔒 Other Work
+### 💼 Experience
 
-Some of what I build is private:
+**Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map ↗**](https://a0merr.github.io/ohio-river-way-map/)<br>
+Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail
 
-- **AI / agents** — a personal LLM-dev sandbox, an OpenJarvis voice-assistant fork, and a self-developing *Hearts of Iron IV* AI *(C#)*
-- **Quant** — prediction-market pricing analysis *(Python)*
+- Audited public river access points in the field across **73 miles of the Ohio River**, and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map)
+- Built the contact database and live dashboard used to coordinate outreach to partner organizations and towns
 
-Happy to walk through any of these — [reach out](mailto:a0merr05@louisville.edu).
+---
+
+### 🧰 Toolkit
+
+| | What I use | See it in |
+|---|---|---|
+| **Security** | Sigma, SARIF, eBPF, systemd | [siglint](https://github.com/a0merr/siglint), [secstatus](https://github.com/a0merr/secstatus) |
+| **Systems** | Rust, Windows and Linux networking | [netwatch](https://github.com/a0merr/netwatch) |
+| **AI / ML** | Python, PyTorch, Anthropic API | [autolab](https://github.com/a0merr/autolab), [auto-research-slm](https://github.com/a0merr/auto-research-slm) |
+| **Backend** | Java 21, Spring Boot, PostgreSQL, Node.js, Express, SQLite | [tradejournal](https://github.com/a0merr/tradejournal), [food pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-) |
+| **Web** | JavaScript, TypeScript, React, three.js, Cloudflare Workers | [Agent HQ](https://github.com/a0merr/agent-hq-public), [tradejournal](https://github.com/a0merr/tradejournal) |
+| **Data** | NumPy, Pandas | [axiom-backtest](https://github.com/a0merr/axiom-backtest) |
+
+Also: C, C++, C# and SQL.
 
 ---
 
 ### 🎓 Honors & Certifications
 
-🏅 **Dean's List** — Fall 2024, Fall 2025, Spring 2026 &nbsp;·&nbsp; 👥 **First Year Leadership Program** — Top 10%
-
-**Anthropic-certified** across Claude, the Claude API, MCP, and agents — **17 credentials** &nbsp;·&nbsp; **Google Cloud** — 3 GenAI/LLM badges &nbsp;·&nbsp; **Microsoft Learn** — 85 badges, 17 trophies, Level 10 (GitHub Foundations + Copilot paths)
+- 🏅 **Dean's List:** Fall 2024, Fall 2025, Spring 2026
+- 👥 **First Year Leadership Program:** Top 10%
+- 🤖 **Anthropic:** 17 credentials across Claude, the Claude API, MCP and agents
+- ☁️ **Google Cloud:** 3 GenAI/LLM badges &nbsp;·&nbsp; **Microsoft Learn:** Level 10, with 85 badges and 17 trophies
 
 <details>
 <summary>Verify the 17 Anthropic credentials ↗</summary>
@@ -203,19 +210,6 @@ Happy to walk through any of these — [reach out](mailto:a0merr05@louisville.ed
 
 ---
 
-### 📊 At a Glance
-
-<div align="center">
-
-<img height="150" src="https://raw.githubusercontent.com/a0merr/a0merr/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
-<img height="150" src="https://raw.githubusercontent.com/a0merr/a0merr/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most-used languages by commits" />
-
-</div>
-
----
-
-### 🟡 Contribution Graph
-
 <div align="center">
 
 <picture>
@@ -224,14 +218,6 @@ Happy to walk through any of these — [reach out](mailto:a0merr05@louisville.ed
   <img alt="Pac-Man animation eating the squares of Andrew Merritt's GitHub contribution graph" src="https://raw.githubusercontent.com/a0merr/a0merr/output/pacman-contribution-graph.svg">
 </picture>
 
-</div>
-
----
-
-<div align="center">
-
-*Available for a **Summer 2027** internship, and full-time from **January 2028** — feel free to reach out!*
-
-📧 **a0merr05@louisville.edu**
+**Hiring for Summer 2027?** [Email me](mailto:a0merr05@louisville.edu) or [read my resume](Andrew_Merritt_Resume.pdf).
 
 </div>
