@@ -12,48 +12,25 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrew-merritt-ab425537a)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:a0merr05@louisville.edu)
 
-[Start here](#-start-here) &nbsp;·&nbsp; [Security](#-security) &nbsp;·&nbsp; [AI agents](#-ai-agents) &nbsp;·&nbsp; [More projects](#-more-projects) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Toolkit](#-toolkit) &nbsp;·&nbsp; [Certifications](#-honors--certifications)
+[Security](#-security) &nbsp;·&nbsp; [AI agents](#-ai-agents) &nbsp;·&nbsp; [More projects](#-more-projects) &nbsp;·&nbsp; [Experience](#-experience) &nbsp;·&nbsp; [Toolkit](#-toolkit) &nbsp;·&nbsp; [Certifications](#-honors--certifications)
 
 </div>
 
 I build tools that **catch what shouldn't be there**, and agents that **do real work without being able to do real damage**.
 
-- **Looking for:** a **Summer 2027** internship in software engineering or security, and full-time work from **January 2028**
-- **Studying:** Computer Science (B.A.) at the University of Louisville, **3.62 GPA**, graduating **December 2027**
-- **Based in:** the Louisville, Kentucky area
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><h3>99.2%</h3>of SigmaHQ's 3,161 detection rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
-<td align="center" valign="top" width="50%"><h3>126×</h3>faster backtests in <a href="https://github.com/a0merr/axiom-backtest">axiom-backtest</a>, by vectorizing bar alignment</td>
-</tr>
-<tr>
-<td align="center" valign="top" width="50%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a> I managed for a team of 4</td>
-<td align="center" valign="top" width="50%"><h3>73 miles</h3>of Ohio River access points audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
-</tr>
-</table>
-
-## 🧭 Start here
-
-| If you want to | Go to |
-|---|---|
-| **Decide whether to interview me** | [Resume](Andrew_Merritt_Resume.pdf) (one page), then [Experience](#-experience) |
-| **Click on something that works** | [Agent HQ demo](https://agent-hq-demo.a0merr.workers.dev) or the [Ohio River map](https://a0merr.github.io/ohio-river-way-map/), both in your browser with no sign-up |
-| **Run something** | [siglint](#siglint--catch-attacks-in-your-logs-and-fail-the-build-when-you-do), three commands on Windows, macOS or Linux |
-| **Read my code** | siglint's [condition parser](https://github.com/a0merr/siglint/blob/main/src/siglint/condition.py), a short recursive-descent parser for Sigma's rule language |
-| **See how I think** | [Why a security monitor can't trust its own input](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), or a [case study](https://github.com/a0merr/axiom-backtest/blob/main/docs/CASE_STUDY.md) where my own example strategy loses to just holding SPY |
+I'm a Computer Science student at the University of Louisville (**3.62 GPA**, graduating **December 2027**), looking for a **Summer 2027 internship** in software engineering or security. Available full-time from **January 2028**.
 
 ## 🔐 Security
 
 ### [siglint](https://github.com/a0merr/siglint) &nbsp;·&nbsp; catch attacks in your logs, and fail the build when you do
 
-`Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**`pip install siglint` →**](https://pypi.org/project/siglint/)
+`Python` `Detection Engineering` `SARIF` &nbsp;·&nbsp; [**PyPI&nbsp;→**](https://pypi.org/project/siglint/)
 
-Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It reads Sigma's real condition syntax, and counts events per source IP to catch brute force.
+Scans logs against [Sigma](https://github.com/SigmaHQ/sigma) rules, the open standard for threat detection, and sends what it finds to GitHub's **Security tab**. It loads **99.2% of SigmaHQ's 3,161 rules**, and counts events per source IP to catch brute force.
 
 <a href="https://github.com/a0merr/siglint"><img src="assets/siglint.svg" width="100%" alt="siglint scanning two log files: 13 findings listed by severity, from a reverse shell to an SSH brute force, then exit code 1 to fail the build" /></a>
 
-Try it on the sample log. It comes with 15 rules, so there's nothing to set up:
+Try it on a sample log, with the 15 built-in rules:
 
 ```bash
 pip install siglint
@@ -61,7 +38,7 @@ git clone https://github.com/a0merr/siglint
 siglint scan siglint/examples/auth.log
 ```
 
-[Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif)
+[Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif) &nbsp;·&nbsp; [Read the rule parser →](https://github.com/a0merr/siglint/blob/main/src/siglint/condition.py)
 
 ### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
 
@@ -139,7 +116,7 @@ python quickstart.py
 ### [axiom-backtest](https://github.com/a0merr/axiom-backtest)
 `Python` `Quant`
 
-Tells you when a trading strategy is **overfit**. Realistic costs, no look-ahead, and walk-forward tests built in. Its own [case study](https://github.com/a0merr/axiom-backtest/blob/main/docs/CASE_STUDY.md) says plainly that the example strategy doesn't beat holding SPY.
+Tells you when a trading strategy is **overfit**. Realistic costs, no look-ahead, and walk-forward tests built in. Vectorizing bar alignment made it **126× faster**. Its own [case study](https://github.com/a0merr/axiom-backtest/blob/main/docs/CASE_STUDY.md) says plainly that the example strategy doesn't beat holding SPY.
 
 </td>
 <td width="50%" valign="top">
@@ -161,7 +138,7 @@ Turns a trading bot's fills into positions and performance you can review. On ev
 ### [Campus Food Pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-)
 `Express` `SQLite` `Team of 4`
 
-Students request food privately and book a pickup. I was **project manager and built the staff side**: pickups, low-stock alerts and reports. We finished every requirement.
+Students request food privately and book a pickup. I was **project manager and built the staff side**: pickups, low-stock alerts and reports. We met every requirement, with **315 tests**.
 
 </td>
 <td width="50%" valign="top">
@@ -178,7 +155,6 @@ Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a gh
 </table>
 
 **Also public:** [python-baseline](https://github.com/a0merr/python-baseline), a Python project template with tests, CI and Docker<br>
-**Archived:** [Smart Meeting Summarizer](https://github.com/a0merr/Smart-Meeting-Summarizer) · [IDD Challenge 2026](https://github.com/a0merr/IDD_Programming_Challenge_2026)<br>
 **Private, happy to walk through:** a *Hearts of Iron IV* AI that develops itself *(C#)*, an OpenJarvis voice-assistant fork, an LLM sandbox, and prediction-market pricing analysis *(Python)*
 
 ## 💼 Experience
@@ -191,17 +167,11 @@ Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trai
 
 ## 🧰 Toolkit
 
-| | What I use | See it in |
-|---|---|---|
-| **Security** | Sigma, SARIF, eBPF, systemd | [siglint](https://github.com/a0merr/siglint), [secstatus](https://github.com/a0merr/secstatus) |
-| **Systems** | Rust, Windows and Linux networking | [netwatch](https://github.com/a0merr/netwatch) |
-| **AI / ML** | Python, PyTorch, Anthropic API | [autolab](https://github.com/a0merr/autolab), [auto-research-slm](https://github.com/a0merr/auto-research-slm) |
-| **Backend** | Java 21, Spring Boot, PostgreSQL, Node.js, Express, SQLite | [tradejournal](https://github.com/a0merr/tradejournal), [food pantry](https://github.com/a0merr/University-Food-Pantry-CSE-350-) |
-| **Web** | JavaScript, TypeScript, React, three.js, Cloudflare Workers | [Agent HQ](https://github.com/a0merr/agent-hq-public), [tradejournal](https://github.com/a0merr/tradejournal) |
-| **Delivery** | Docker, GitHub Actions, Testcontainers | [tradejournal](https://github.com/a0merr/tradejournal), [python-baseline](https://github.com/a0merr/python-baseline) |
-| **Data** | NumPy, Pandas | [axiom-backtest](https://github.com/a0merr/axiom-backtest) |
-
-Also: C, C++, C# and SQL.
+**Languages:** Python, Java, C++, C, C#, Rust, JavaScript, TypeScript, SQL<br>
+**Security:** Sigma, SARIF, eBPF, systemd<br>
+**AI / ML:** PyTorch, NumPy, Pandas, Anthropic API<br>
+**Web and backend:** Spring Boot, Node.js, Express, React, three.js, Cloudflare Workers, PostgreSQL, SQLite<br>
+**Delivery:** Docker, GitHub Actions, Testcontainers
 
 ## 🎓 Honors & Certifications
 
