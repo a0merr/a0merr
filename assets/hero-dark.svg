@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">Andrew Merritt</title>
+  <desc id="d">Security tools and AI agents. Computer Science, University of Louisville. Open to Summer 2027 internships, and full-time from January 2028.</desc>
+  <style>
+    .s { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif }
+    .m { font: 19px ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace; white-space: pre }
+    .k { fill: #5eead4 } .v { fill: #fbbf24 } .x { fill: #d6dce5 } .d { fill: #7d8796 }
+    .cursor { animation: blink 1.2s steps(1) infinite }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+  </style>
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="378" rx="18" fill="#0a0c10" stroke="#2a313c" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="376" rx="17" fill="url(#g)"/>
+
+  <text class="s" x="56" y="140" font-size="78" font-weight="750" letter-spacing="-2" fill="#eceef2">Andrew Merritt</text>
+  <text class="s" x="58" y="200" font-size="36" font-weight="600" fill="#5fd4c4">Security tools &amp; AI agents</text>
+  <text class="s" x="58" y="246" font-size="25" fill="#949bab">Computer Science, University of Louisville</text>
+  <rect x="58" y="282" width="496" height="48" rx="24" fill="#10211f" stroke="#5fd4c4"/>
+  <circle cx="84" cy="306" r="6" fill="#5fd4c4"/>
+  <text class="s" x="102" y="314" font-size="22" font-weight="600" fill="#eceef2">Open to Summer 2027 internships</text>
+
+  <rect x="690" y="44" width="456" height="292" rx="14" fill="#0d1116" stroke="#2a313c" stroke-width="2"/>
+  <circle cx="716" cy="70" r="6" fill="#ff5f57"/><circle cx="736" cy="70" r="6" fill="#febc2e"/><circle cx="756" cy="70" r="6" fill="#28c840"/>
+  <text class="m d" x="780" y="76" style="font-size:16px">andrew-merritt.yml</text>
+  <path d="M691 92H1145" stroke="#1f262f" stroke-width="2"/>
+  <g class="m">
+    <text x="714" y="126"><tspan class="k">title:</tspan><tspan class="x"> Andrew Merritt</tspan></text>
+    <text x="714" y="155"><tspan class="k">status:</tspan><tspan class="v"> open-to-work</tspan></text>
+    <text x="714" y="184"><tspan class="k">detection:</tspan></text>
+    <text x="714" y="213"><tspan class="k">  focus:</tspan><tspan class="x"> [security, ai-agents]</tspan></text>
+    <text x="714" y="242"><tspan class="k">  internship:</tspan><tspan class="x"> summer-2027</tspan></text>
+    <text x="714" y="271"><tspan class="k">  full_time:</tspan><tspan class="x"> jan-2028</tspan></text>
+    <text x="714" y="300"><tspan class="k">level:</tspan><tspan class="v"> high</tspan></text>
+  </g>
+  <rect class="cursor" x="850" y="284" width="10" height="21" fill="#d6dce5"/>
+</svg>
