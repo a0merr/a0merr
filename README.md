@@ -21,10 +21,12 @@ I build tools that **catch what shouldn't be there**, and agents that **do real 
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><h3>99.2%</h3>of SigmaHQ's 3,161 rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
-<td align="center" valign="top" width="25%"><h3>126×</h3>faster backtests in my <a href="https://github.com/a0merr/axiom-backtest">axiom engine</a></td>
-<td align="center" valign="top" width="25%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a></td>
-<td align="center" valign="top" width="25%"><h3>73 mi</h3>of river access audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
+<td align="center" valign="top" width="50%"><h3>99.2%</h3>of SigmaHQ's 3,161 detection rules load in <a href="https://github.com/a0merr/siglint">siglint</a></td>
+<td align="center" valign="top" width="50%"><h3>126×</h3>faster backtests in <a href="https://github.com/a0merr/axiom-backtest">axiom-backtest</a>, by vectorizing bar alignment</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><h3>315</h3>tests behind the <a href="https://github.com/a0merr/University-Food-Pantry-CSE-350-">food pantry app</a> I managed for a team of 4</td>
+<td align="center" valign="top" width="50%"><h3>73 miles</h3>of Ohio River access points audited and <a href="https://a0merr.github.io/ohio-river-way-map/">mapped</a></td>
 </tr>
 </table>
 
