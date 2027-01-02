@@ -42,35 +42,40 @@ Runs as a [GitHub Action](https://github.com/a0merr/siglint#github-action) too: 
 
 [Watch the demo →](https://github.com/a0merr/siglint/blob/main/assets/demo.gif) &nbsp;·&nbsp; [Read the rule parser →](https://github.com/a0merr/siglint/blob/main/src/siglint/condition.py)
 
-### [netwatch](https://github.com/a0merr/netwatch) &nbsp;·&nbsp; spot the program that shouldn't be online
+### [netwatch](https://github.com/a0merr/netwatch) and [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; spot the program that shouldn't be online
 
-<a href="https://github.com/a0merr/netwatch"><img src="assets/netwatch.svg" align="right" width="380" alt="netwatch example alerts: an unsigned chrome.exe in a downloads folder, an inbound connection on port 445, and a curl running from /tmp" /></a>
+Two monitors that learn what normally uses your network, then alert on anything new. secstatus sees each connection the moment it opens. netwatch checks whether the program behind it is really what it claims to be.
 
-`Rust` `Windows` `Linux` &nbsp;·&nbsp; [**Install →**](https://github.com/a0merr/netwatch#install-on-windows)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Learns which programs normally use your network, then alerts on new ones. It checks **who signed the program** on Windows and **where its file lives** on Linux, so an impostor stands out.
+<a href="https://github.com/a0merr/netwatch"><img src="assets/netwatch.svg" width="100%" alt="netwatch example alerts: an unsigned chrome.exe in a downloads folder, an inbound connection on port 445, and a curl running from /tmp" /></a>
 
-Python runs everyone's scripts under one name, so it shows **which script** is behind the connection.
+**netwatch** &nbsp;·&nbsp; `Rust` `Windows` `Linux` &nbsp;·&nbsp; [**Install →**](https://github.com/a0merr/netwatch#install-on-windows)
+
+Checks **who signed the program** on Windows and **where its file lives** on Linux, so an impostor stands out. For Python, it shows **which script** is behind the connection.
 
 Watch it catch [a fake Chrome →](https://github.com/a0merr/netwatch/blob/main/docs/demo-windows.gif) &nbsp;·&nbsp; [a fake curl →](https://github.com/a0merr/netwatch/blob/main/docs/demo.gif)
 
-<br clear="both">
+</td>
+<td width="50%" valign="top">
 
-### [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; see every outbound connection on a Linux desktop
+<a href="https://github.com/a0merr/secstatus"><img src="assets/secstatus.svg" width="100%" alt="secstatus example panel: threat level yellow, blocked connections, failed sign-ins, and one outbound connection by wget" /></a>
 
-<a href="https://github.com/a0merr/secstatus"><img src="assets/secstatus.svg" align="right" width="380" alt="secstatus example panel: threat level yellow, blocked connections, failed sign-ins, and one outbound connection by wget" /></a>
+**secstatus** &nbsp;·&nbsp; `Python` `eBPF` `Linux` &nbsp;·&nbsp; [**Install →**](https://github.com/a0merr/secstatus#install)
 
-`Python` `eBPF` `Linux` &nbsp;·&nbsp; [**Install →**](https://github.com/a0merr/secstatus#install)
+An **eBPF** probe sees every outbound TCP connection with the command behind it. The panel turns **yellow or red** when something new opens a port or calls out.
 
-Host intrusion detection. An **eBPF** probe sees every outbound TCP connection with the command behind it.
+It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
 
-The panel turns **yellow or red** when something new opens a port or calls out. It [treats its own input as hostile](https://github.com/a0merr/secstatus#treating-its-own-input-as-hostile), down to process names.
-
-<br clear="both">
+</td>
+</tr>
+</table>
 
 ### [SigmaHQ/sigma #6080](https://github.com/SigmaHQ/sigma/pull/6080) &nbsp;·&nbsp; open source contribution
 
-Pins and caches the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
+Proposes pinning and caching the CI dependencies, so an unrelated release can't break contributors' pull requests. *Open, with one approval so far.*
 
 ## 🤖 AI Agents
 
@@ -158,16 +163,14 @@ Snake and Tetris on a rendering engine I wrote for the terminal. Tetris has a gh
 </tr>
 </table>
 
-**Also public:** [python-baseline](https://github.com/a0merr/python-baseline), a Python project template with tests, CI and Docker<br>
-**Private, happy to walk through:** a *Hearts of Iron IV* AI that develops itself *(C#)*, an OpenJarvis voice-assistant fork, an LLM sandbox, and prediction-market pricing analysis *(Python)*
-
 ## 💼 Experience
 
 **Research Intern, University of Louisville** &nbsp;·&nbsp; May – Aug 2026 &nbsp;·&nbsp; [**Live map →**](https://a0merr.github.io/ohio-river-way-map/)<br>
 Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trail
 
-- Audited public river access points in the field across **73 miles of the Ohio River**, and shipped the results as an [interactive map](https://github.com/a0merr/ohio-river-way-map)
-- Built the contact database and live dashboard used to coordinate outreach to partner organizations and towns
+- Built and shipped an [interactive map](https://github.com/a0merr/ohio-river-way-map) of public river access along **73 miles of the Ohio River**, in JavaScript and Leaflet, with a Python pipeline that rebuilds it from the audit spreadsheets
+- Built the contact database and dashboard used to coordinate outreach to partner organizations and towns
+- Audited the access points in the field
 
 ## 🧰 Toolkit
 
@@ -181,45 +184,11 @@ Aqlan Lab Internship Program, on the Ohio River Way "Paddle the Ohio" water trai
 
 - 🏅 **Dean's List:** Fall 2024, Fall 2025, Spring 2026
 - 👥 **First Year Leadership Program:** Top 10%
-- 🤖 **Anthropic:** 17 credentials across Claude, the Claude API, MCP and agents
-- ☁️ **Google Cloud:** 3 GenAI/LLM badges &nbsp;·&nbsp; **[Microsoft Learn](https://learn.microsoft.com/en-us/users/andrewmerritt-3862/):** Level 10, with 85 badges and 17 trophies
-
-<details>
-<summary>Verify the 17 Anthropic credentials ↗</summary>
-
-<br>
-
-| Certificate | Credential ID |
-|---|---|
-| Building with the Claude API | [f6qkmdnf2zoe ↗](https://verify.skilljar.com/c/f6qkmdnf2zoe) |
-| Claude Code in Action | [d6nyav6yuhpy ↗](https://verify.skilljar.com/c/d6nyav6yuhpy) |
-| Claude Code 101 | [sprzzd7suibi ↗](https://verify.skilljar.com/c/sprzzd7suibi) |
-| Claude 101 | [xcr9837c5gvg ↗](https://verify.skilljar.com/c/xcr9837c5gvg) |
-| Claude Platform 101 | [s8dmxzydkezb ↗](https://verify.skilljar.com/c/s8dmxzydkezb) |
-| Claude in Amazon Bedrock | [g2ttazip2wv4 ↗](https://verify.skilljar.com/c/g2ttazip2wv4) |
-| Claude with Vertex AI | [wbu3cuce7ugp ↗](https://verify.skilljar.com/c/wbu3cuce7ugp) |
-| Intro to MCP | [upg394ou3crp ↗](https://verify.skilljar.com/c/upg394ou3crp) |
-| MCP: Advanced Topics | [xykm4crh4ay3 ↗](https://verify.skilljar.com/c/xykm4crh4ay3) |
-| Intro to Claude Cowork | [grphy65wkbp7 ↗](https://verify.skilljar.com/c/grphy65wkbp7) |
-| Intro to Agent Skills | [2phz3y39pwvs ↗](https://verify.skilljar.com/c/2phz3y39pwvs) |
-| Introduction to Subagents | [b5xjbyuj9def ↗](https://verify.skilljar.com/c/b5xjbyuj9def) |
-| AI Capabilities & Limitations | [69whjxaog862 ↗](https://verify.skilljar.com/c/69whjxaog862) |
-| AI Fluency: Framework & Foundations | [csssuyoh9wnf ↗](https://verify.skilljar.com/c/csssuyoh9wnf) |
-| AI Fluency for Students | [4cwqsiban77t ↗](https://verify.skilljar.com/c/4cwqsiban77t) |
-| AI Fluency for Small Businesses | [y9xbpqn26h99 ↗](https://verify.skilljar.com/c/y9xbpqn26h99) |
-| AI Fluency for Nonprofits | [4exfindtw6rn ↗](https://verify.skilljar.com/c/4exfindtw6rn) |
-
-</details>
+- 🤖 **Anthropic course certificates:** [Building with the Claude API](https://verify.skilljar.com/c/f6qkmdnf2zoe), [MCP: Advanced Topics](https://verify.skilljar.com/c/xykm4crh4ay3), [Claude Code in Action](https://verify.skilljar.com/c/d6nyav6yuhpy), [Claude in Amazon Bedrock](https://verify.skilljar.com/c/g2ttazip2wv4)
 
 ---
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/a0merr/a0merr/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/a0merr/a0merr/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man animation eating the squares of Andrew Merritt's GitHub contribution graph" src="https://raw.githubusercontent.com/a0merr/a0merr/output/pacman-contribution-graph.svg">
-</picture>
 
 **Hiring for Summer 2027?** [Email me](mailto:a0merr05@louisville.edu) or [read my resume](Andrew_Merritt_Resume.pdf).
 

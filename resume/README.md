@@ -16,23 +16,31 @@ here, not the PDF.
 ## Build
 
 ```sh
-node resume/build.js                # public copy   -> Andrew_Merritt_Resume.pdf
-node resume/build.js --with-phone   # full copy     -> Andrew_Merritt_Resume_full.pdf
+node resume/build.js                # security   -> Andrew_Merritt_Resume.pdf
+node resume/build.js --software     # software   -> Andrew_Merritt_Resume_Software.pdf
+node resume/build.js --with-phone   # either one, with the phone number -> ..._full.pdf
 ```
 
-Works on Windows, macOS and Linux. `pwsh resume/build.ps1 [-WithPhone]` does
+Works on Windows, macOS and Linux. `pwsh resume/build.ps1 [-Software] [-WithPhone]` does
 the same thing. Requires Node.js and Chrome, Chromium or Edge; set
 `CHROME_PATH` to pick a specific browser.
 
-### Two variants, on purpose
+### Security and software, from one source
+
+Anything marked `class="only-security"` or `class="only-software"` in
+`resume.html` appears on that resume alone; everything else is on both. The
+security one is the default, and is what the profile README links to. Rebuild
+both after any edit: each has to fit on one page.
+
+### With and without the phone number, on purpose
 
 `Andrew_Merritt_Resume.pdf` is committed and served from a public GitHub URL.
 The default build **omits the phone number** from it. Anything marked
 `class="private"` in `resume.html` is hidden by injecting a single
 `display: none` rule at render time.
 
-`-WithPhone` keeps it and writes to `Andrew_Merritt_Resume_full.pdf`, which
-`.gitignore` excludes. That is the copy to attach to an application.
+`--with-phone` keeps it and adds `_full` to the file name, which `.gitignore`
+excludes. That is the copy to attach to an application.
 
 The reason for the split: a PDF emailed to a recruiter and a file served from
 a public URL are different exposure classes, and git history is permanent —

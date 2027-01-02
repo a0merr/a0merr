@@ -1,5 +1,5 @@
 /*
- * build.js [--with-phone] [--skip-verify]
+ * build.js [--software] [--with-phone] [--skip-verify]
  *
  * Builds Andrew_Merritt_Resume.pdf from resume.html. Renders the page with
  * headless Chrome, Chromium or Edge, stamps the PDF's /Title and /Author
@@ -10,8 +10,10 @@
  * build.ps1 is a thin wrapper around this, kept so `pwsh resume/build.ps1`
  * still works.
  *
- *   --with-phone   Keep the phone number. Writes Andrew_Merritt_Resume_full.pdf,
- *                  which .gitignore keeps out of the repo - the copy to send
+ *   --software     Build the software engineering resume instead of the security
+ *                  one. Writes Andrew_Merritt_Resume_Software.pdf.
+ *   --with-phone   Keep the phone number. Adds _full to the file name, which
+ *                  .gitignore keeps out of the repo - the copy to send
  *                  directly to an employer. Without it the build produces the
  *                  public copy, with anything marked class="private" hidden.
  *                  The number comes from RESUME_PHONE or resume/private.json,
@@ -28,14 +30,15 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 const { pathToFileURL } = require('url');
 
-const FLAGS = new Set(['--with-phone', '--skip-verify']);
+const FLAGS = new Set(['--software', '--with-phone', '--skip-verify']);
 const args = process.argv.slice(2);
 const unknown = args.filter((a) => !FLAGS.has(a));
 if (unknown.length) {
   console.error(`Unknown argument(s): ${unknown.join(' ')}`);
-  console.error('Usage: node resume/build.js [--with-phone] [--skip-verify]');
+  console.error('Usage: node resume/build.js [--software] [--with-phone] [--skip-verify]');
   process.exit(2);
 }
+const SOFTWARE = args.includes('--software');
 const WITH_PHONE = args.includes('--with-phone');
 const SKIP_VERIFY = args.includes('--skip-verify');
 
@@ -44,7 +47,7 @@ const REPO_ROOT = path.dirname(RESUME_DIR);
 const SOURCE = path.join(RESUME_DIR, 'resume.html');
 const OUTPUT = path.join(
   REPO_ROOT,
-  WITH_PHONE ? 'Andrew_Merritt_Resume_full.pdf' : 'Andrew_Merritt_Resume.pdf'
+  `Andrew_Merritt_Resume${SOFTWARE ? '_Software' : ''}${WITH_PHONE ? '_full' : ''}.pdf`
 );
 
 /* resume.html is a public file, so the phone number is not in it - only this
@@ -174,18 +177,19 @@ function build() {
   }
 
   // Always render from a copy. The full variant gets the number substituted
-  // in; the public variant gets the placeholder removed and anything marked
-  // .private hidden with one injected rule.
-  const html = WITH_PHONE
-    ? source.split(PHONE_TOKEN).join(escapeHtml(readPhone()))
-    : source
-        .split(PHONE_TOKEN)
-        .join('')
-        .replace('</head>', '  <style>.private { display: none; }</style>\n  </head>');
+  // in; the public variant gets the placeholder removed. One injected rule
+  // hides what this variant leaves out.
+  const hidden = [SOFTWARE ? '.only-security' : '.only-software'];
+  if (!WITH_PHONE) hidden.push('.private');
+  const html = source
+    .replace('</head>', `  <style>${hidden.join(', ')} { display: none; }</style>\n  </head>`)
+    .split(PHONE_TOKEN)
+    .join(WITH_PHONE ? escapeHtml(readPhone()) : '');
   fs.writeFileSync(SCRATCH_HTML, html);
   const renderSource = SCRATCH_HTML;
 
   console.log(`Rendering ${SOURCE}`);
+  console.log(`  resume:  ${SOFTWARE ? 'software' : 'security'}`);
   console.log(`  variant: ${WITH_PHONE ? 'full (includes phone number)' : 'public (phone number omitted)'}`);
   console.log(`  browser: ${browser}`);
 
