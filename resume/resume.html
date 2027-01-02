@@ -22,16 +22,18 @@
       ><a href="https://www.linkedin.com/in/andrew-merritt-ab425537a">linkedin.com/in/andrew-merritt-ab425537a</a>
     </p>
 
+    <!-- One source, two resumes: build.js hides .only-software by default and
+         .only-security with --software. Everything else is on both. -->
     <p class="summary">
-      Cybersecurity-focused Computer Science student (3.68 GPA, graduating December 2027) who builds
-      detection tooling, autonomous AI agents, and quantitative infrastructure in Python, Java, and
-      C++ &mdash; shipped end to end: a Sigma detection-as-code CLI that validates 99.2% of
+      <span class="only-security">Cybersecurity-focused </span>Computer Science student (3.68 GPA,
+      graduating December 2027) who builds detection tooling, autonomous AI agents, and quantitative
+      infrastructure in Python, Rust, JavaScript, and Java &mdash; shipped end to end: a Sigma detection-as-code CLI that validates 99.2% of
       SigmaHQ&rsquo;s rules, a live operations dashboard for AI agents, a self-directed ML research
       agent, and a 126&times; faster backtester.
     </p>
 
     <p class="availability">
-      Seeking a <strong>Summer 2027</strong> software engineering or security internship &mdash;
+      Seeking a <strong>Summer 2027</strong> software engineering<span class="only-security"> or security</span> internship &mdash;
       available full-time from <strong>January 2028</strong>.
     </p>
 
@@ -56,7 +58,7 @@
 
     <h2>Technical Skills</h2>
     <div class="entry skills">
-      <div><span class="label">Languages</span> Python, C++, C, Java, C#, TypeScript, JavaScript, SQL (expanding: Rust)</div>
+      <div><span class="label">Languages</span> Python, Java, C++, C, C#, Rust, JavaScript, TypeScript, SQL</div>
       <div><span class="label">AI / ML</span> PyTorch, NumPy, Pandas, Anthropic API, Claude Code, LLM agent orchestration and tool-use design, OpenTelemetry</div>
       <div><span class="label">Systems</span> Spring Boot, PostgreSQL, React, Node.js, Cloudflare Workers, REST API design, Docker, GitHub Actions CI/CD, Testcontainers, Linux</div>
       <div><span class="label">Security</span> Sigma detection rules, SARIF, detection as code, eBPF, Cloudflare Access, JWT and bcrypt, secret scanning (gitleaks), dependency pinning</div>
@@ -83,6 +85,7 @@
           Added per-source-IP sliding-window thresholds that catch brute force, e.g. 5 failed SSH
           logins in a minute.
         </li>
+        <li>Tested on 8.8 million public log events, with false alarms and misses published.</li>
       </ul>
     </div>
 
@@ -155,7 +158,7 @@
           Replaced per-bar pandas lookups with vectorized alignment: 864,332 rows/sec against 6,877, a
           126&times; speedup on a 10M-row dataset (~8.5s).
         </li>
-        <li>
+        <li class="only-software">
           Case study under rolling-origin walk-forward validation (50/200 MA crossover,
           2010&ndash;2024): Sharpe 0.78, 95% CI [0.30, 1.27], OOS mean 0.81 across 10 folds &mdash; and
           reported that it underperforms buy-and-hold SPY at 0.84. Built to falsify strategies, not
@@ -164,7 +167,7 @@
       </ul>
     </div>
 
-    <div class="entry">
+    <div class="entry only-software">
       <div class="row">
         <span class="title">tradejournal &mdash; Full-Stack Trade Journal</span>
         <span class="meta">Java &bull; Spring Boot &bull; PostgreSQL &bull; React</span>
@@ -178,7 +181,9 @@
     </div>
 
     <div class="additional">
-      <span class="label">Additional:</span> Campus Food Pantry (project manager, team of 4; Express, SQLite) &bull;
+      <span class="label">Additional:</span>
+      <span class="only-security">tradejournal (Java, Spring Boot, PostgreSQL, React) &bull;</span>
+      Campus Food Pantry (project manager, team of 4; Express, SQLite) &bull;
       Terminal Arcade (ANSI engine, Python) &bull;
       python-baseline (CI, Docker) &bull; ASList&lt;T&gt; (C++ templates) &bull; IDD Challenge 2026
       (TypeScript)
@@ -192,9 +197,9 @@
       </div>
       <ul>
         <li>
-          Hardened the CI supply chain of the open detection-rule standard (3,000+ rules used across
-          SIEM platforms) by pinning test and validation dependencies into dedicated requirements
-          files, so an upstream release can no longer break contributor pull requests.
+          Proposed hardening the CI supply chain of the open detection-rule standard (3,000+ rules used
+          across SIEM platforms) by pinning test and validation dependencies in dedicated requirements
+          files, so an upstream release cannot break contributor pull requests.
         </li>
       </ul>
     </div>
@@ -212,13 +217,12 @@
       </div>
       <ul>
         <li>
-          Ran field ground-truthing audits of public access points across 73 miles of the Ohio River
-          Corridor (Milton to West Point, KY), logging launch conditions, hazards, and amenities into
-          a shared tracker, and shipped an interactive verified-improvements map
-          (ohio-river-way-map).
+          Shipped an interactive map (JavaScript, Leaflet, Python data pipeline; ohio-river-way-map) of
+          public access points across 73 miles of the Ohio River Corridor (Milton to West Point, KY),
+          from field audits I ran of launch conditions, hazards, and amenities.
         </li>
         <li>
-          Built a stakeholder contact database and live dashboard coordinating outreach across partner
+          Built a stakeholder contact database and dashboard coordinating outreach across partner
           organizations, municipalities, and community groups along the river corridor.
         </li>
         <li>
@@ -251,7 +255,7 @@
       <ul>
         <li>
           First Year Leadership Program (top 10%) &bull; Dean&rsquo;s List: Fall 2024, Fall 2025,
-          Spring 2026 &bull; Anthropic: 17 certifications &bull; Google Cloud: 3 skill badges
+          Spring 2026 &bull; Anthropic: 17 course certificates &bull; Google Cloud: 3 skill badges
         </li>
       </ul>
     </div>

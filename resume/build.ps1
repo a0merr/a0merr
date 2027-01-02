@@ -8,7 +8,7 @@
     stamp /Title and /Author, verify, then publish - lives in build.js, which
     runs the same way on Windows, macOS and Linux:
 
-        node resume/build.js [--with-phone] [--skip-verify]
+        node resume/build.js [--software] [--with-phone] [--skip-verify]
 
     See resume/README.md.
 
@@ -18,7 +18,11 @@
 
 [CmdletBinding()]
 param(
-    # Keep the phone number. Writes Andrew_Merritt_Resume_full.pdf, which
+    # Build the software engineering resume instead of the security one.
+    # Writes Andrew_Merritt_Resume_Software.pdf.
+    [switch]$Software,
+
+    # Keep the phone number. Adds _full to the file name, which
     # .gitignore keeps out of the repo. Without this switch the build produces
     # the public copy, with the phone number omitted.
     [switch]$WithPhone,
@@ -28,6 +32,7 @@ param(
 )
 
 $nodeArgs = @(Join-Path $PSScriptRoot 'build.js')
+if ($Software) { $nodeArgs += '--software' }
 if ($WithPhone) { $nodeArgs += '--with-phone' }
 if ($SkipVerify) { $nodeArgs += '--skip-verify' }
 
