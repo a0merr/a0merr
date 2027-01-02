@@ -50,6 +50,8 @@ Learns which programs normally use your network, then alerts on new ones. It che
 
 Python runs everyone's scripts under one name, so it shows **which script** is behind the connection.
 
+[Watch it catch a fake curl →](https://github.com/a0merr/netwatch/blob/main/docs/demo.gif)
+
 <br clear="both">
 
 ### [secstatus](https://github.com/a0merr/secstatus) &nbsp;·&nbsp; see every outbound connection on a Linux desktop
